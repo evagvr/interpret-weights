@@ -1,0 +1,1 @@
+{"sentiment":0,"confidence":0.5,"key_features":[],"explanation":"The feature identifiers are anonymized, so their meanings and sentiment polarity cannot be determined from the TF-IDF values alone. The label is an uninformed guess."}

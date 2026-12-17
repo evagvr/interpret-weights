@@ -1,0 +1,19 @@
+{
+  "experiment": "tfidf_interpretation_anon",
+  "prompt_id": "doc_6919",
+  "run_id": "r1",
+  "model_name": "chatgpt-web",
+  "provider": "manual",
+  "model_id": "GPT-6",
+  "generation": {
+    "provider": "manual",
+    "model_id": "GPT-6"
+  },
+  "source": "manual",
+  "interface": "chatgpt.com (web), conversatie noua/temporara; temperatura nu se poate seta",
+  "prompt_sha256": "1752ca80e51f273c58fca5ae63eeb04f0f61200d2b3e6d7b43973262baa8b28d",
+  "prompt": "Below is a Romanian product review represented ONLY as a TF-IDF vector (unigrams, lowercase, Romanian without diacritics). Word order and words outside the vocabulary are lost. Each line is: index | feature | TF-IDF value. All features not listed have value 0.\nFeature names have been replaced by anonymous identifiers (f_000, f_001, ...).\n\n51 | f_051 | 0.7915\n83 | f_083 | 0.6111\n\nTask: decide whether the original review was positive (1) or negative (0).\nAnswer with ONE JSON object and nothing else:\n{\"sentiment\": <0 or 1>, \"confidence\": <number between 0 and 1>, \"key_features\": [<up to 5 indices that influenced your decision most>], \"explanation\": \"<at most 2 sentences>\"}\n",
+  "raw_response": "{\"sentiment\":0,\"confidence\":0.5,\"key_features\":[],\"explanation\":\"The feature identifiers are anonymized, so their meanings and sentiment polarity cannot be determined from the TF-IDF values alone. The label is an uninformed guess.\"}\n",
+  "error": null,
+  "timestamp": "2026-12-16T22:41:36+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "sentiment": 1,
+  "confidence": 0.51,
+  "key_features": [47, 42, 86, 33],
+  "explanation": "The listed words are mostly sentiment-neutral, and 'foarte' is an intensifier whose polarity depends on the missing word it modifies. Positive is a weak guess because the available features do not reliably establish sentiment."
+}

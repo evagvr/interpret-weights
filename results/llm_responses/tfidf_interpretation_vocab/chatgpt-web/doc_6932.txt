@@ -1,0 +1,1 @@
+{"sentiment":1,"confidence":0.95,"key_features":[49,17],"explanation":"Both features are positive: 'buna' means 'good' and 'functioneaza' means 'works'. Together, they strongly suggest a favorable product review."}

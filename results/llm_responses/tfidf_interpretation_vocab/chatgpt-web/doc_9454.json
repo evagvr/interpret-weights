@@ -1,0 +1,19 @@
+{
+  "experiment": "tfidf_interpretation_vocab",
+  "prompt_id": "doc_9454",
+  "run_id": "r1",
+  "model_name": "chatgpt-web",
+  "provider": "manual",
+  "model_id": "GPT-6",
+  "generation": {
+    "provider": "manual",
+    "model_id": "GPT-6"
+  },
+  "source": "manual",
+  "interface": "chatgpt.com (web), conversatie noua/temporara; temperatura nu se poate seta",
+  "prompt_sha256": "51cba259ef72d01ebd17e178988ad7e0a0bd3be05bab0c010c804de1090b67cb",
+  "prompt": "Below is a Romanian product review represented ONLY as a TF-IDF vector (unigrams, lowercase, Romanian without diacritics). Word order and words outside the vocabulary are lost. Each line is: index | feature | TF-IDF value. All features not listed have value 0.\nFeature names are the actual words.\n\n4 | am | 0.3211\n6 | are | 0.2401\n7 | asa | 0.3086\n18 | ca | 0.1774\n24 | ce | 0.2389\n32 | dar | 0.2219\n33 | de | 0.1213\n36 | din | 0.2234\n43 | eu | 0.3078\n44 | face | 0.2886\n63 | merita | 0.2828\n67 | nici | 0.2567\n68 | nu | 0.3927\n74 | pentru | 0.2126\n87 | si | 0.1352\n\nTask: decide whether the original review was positive (1) or negative (0).\nAnswer with ONE JSON object and nothing else:\n{\"sentiment\": <0 or 1>, \"confidence\": <number between 0 and 1>, \"key_features\": [<up to 5 indices that influenced your decision most>], \"explanation\": \"<at most 2 sentences>\"}\n",
+  "raw_response": "{\n  \"sentiment\": 0,\n  \"confidence\": 0.78,\n  \"key_features\": [68, 67, 63, 32, 44],\n  \"explanation\": \"The strong presence of negative terms such as 'nu' and 'nici' suggests dissatisfaction. Although 'merita' can express a positive opinion, it is likely negated in the original review.\"\n}\n",
+  "error": null,
+  "timestamp": "2026-12-16T22:41:36+00:00"
+}

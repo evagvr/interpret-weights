@@ -1,0 +1,1 @@
+{"sentiment":1,"confidence":0.51,"key_features":[19],"explanation":"«calitate» means “quality” and is not inherently positive or negative. With no qualifying words or context available, the sentiment is highly uncertain."}

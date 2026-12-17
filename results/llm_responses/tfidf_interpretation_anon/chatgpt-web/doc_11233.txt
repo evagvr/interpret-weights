@@ -1,0 +1,6 @@
+{
+  "sentiment": 1,
+  "confidence": 0.5,
+  "key_features": [47, 42, 86, 33],
+  "explanation": "The feature names are anonymized, so their sentiment polarity cannot be determined from the TF-IDF values alone. The classification is an uncertain guess rather than an evidence-based prediction."
+}

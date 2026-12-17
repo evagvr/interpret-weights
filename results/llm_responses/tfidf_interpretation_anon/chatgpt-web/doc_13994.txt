@@ -1,0 +1,1 @@
+{"sentiment": 1, "confidence": 0.5, "key_features": [4, 2, 18, 74, 36], "explanation": "The sentiment cannot be reliably determined because the feature names are anonymized, and TF-IDF values alone do not indicate whether words are positive or negative. The classification is therefore an uncertain guess."}

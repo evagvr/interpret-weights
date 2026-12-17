@@ -1,0 +1,6 @@
+{
+  "sentiment": 1,
+  "confidence": 0.5,
+  "key_features": [41, 46, 75, 32, 69],
+  "explanation": "The sentiment cannot be reliably determined because the feature names are anonymized, removing the semantic information needed to distinguish positive from negative words. The prediction is therefore an essentially uncertain guess."
+}

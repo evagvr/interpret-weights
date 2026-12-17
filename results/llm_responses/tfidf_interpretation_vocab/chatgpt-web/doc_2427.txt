@@ -1,0 +1,6 @@
+{
+  "sentiment": 1,
+  "confidence": 0.94,
+  "key_features": [49, 14, 47, 51, 4],
+  "explanation": "The words 'functioneaza', 'bine', and 'foarte' strongly indicate positive product performance and satisfaction. The remaining features are mostly neutral grammatical words."
+}

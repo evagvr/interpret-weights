@@ -1,0 +1,1 @@
+{"sentiment": 1, "confidence": 0.99, "key_features": [66, 17, 19, 47], "explanation": "The words 'multumit', 'buna', 'calitate', and 'foarte' strongly indicate satisfaction and a favorable opinion of the product. Together, they provide clear evidence of positive sentiment."}

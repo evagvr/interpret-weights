@@ -1,0 +1,6 @@
+{
+  "sentiment": 0,
+  "confidence": 0.78,
+  "key_features": [68, 67, 63, 32, 44],
+  "explanation": "The strong presence of negative terms such as 'nu' and 'nici' suggests dissatisfaction. Although 'merita' can express a positive opinion, it is likely negated in the original review."
+}

@@ -1,0 +1,1 @@
+{"sentiment":0,"confidence":0.57,"key_features":[68,32,69,75,46],"explanation":"The presence of „nu” and the contrast word „dar” suggests possible dissatisfaction, while „ok” provides some positive evidence. Without word order or context, the sentiment is uncertain."}
