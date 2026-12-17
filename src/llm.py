@@ -218,6 +218,9 @@ def call_api(prompt, model_cfg, config):
         body = {"model": model_id, "temperature": temperature,
                 "messages": [{"role": "user", "content": prompt}]}
 
+        if provider == "groq":
+            body["max_completion_tokens"] = 6500
+
     for attempt in range(config["llm"]["max_retries"]):
         wait = config["llm"]["min_seconds_between_calls"] - (time.time() - _last_call_time)
         if wait > 0:
@@ -234,6 +237,9 @@ def call_api(prompt, model_cfg, config):
         if provider == "gemini":
             parts = data["candidates"][0]["content"]["parts"]
             return "".join(p.get("text", "") for p in parts)
+        if provider == "groq":
+            print("Finish reason:", data["choices"][0].get("finish_reason"))
+            print("Token usage:", data.get("usage"))
         return data["choices"][0]["message"]["content"]
     raise RuntimeError(f"Limita de incercari depasita pentru {model_cfg['name']}")
 

@@ -1,0 +1,4 @@
+method,accuracy,macro_f1,accuracy_loss_pp,corrupted_features
+Weight magnitude,0.3211111111111111,0.30840279908843493,49.61111111111111,"nu, multumit, super, dupa, bun, buna, bine, ok, pret, recomand"
+TF-IDF contribution,0.35333333333333333,0.33485714285714285,46.388888888888886,"nu, bun, dupa, recomand, si, bine, multumit, buna, ok, se"
+Prediction sensitivity,0.35888888888888887,0.3403192839421798,45.83333333333333,"nu, bun, dupa, si, bine, buna, multumit, ok, se, un"
