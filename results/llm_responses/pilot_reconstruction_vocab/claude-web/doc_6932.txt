@@ -1,0 +1,1 @@
+{"logit": 3.0452, "prediction": 1, "top_positive": [17, 49], "top_negative": []}

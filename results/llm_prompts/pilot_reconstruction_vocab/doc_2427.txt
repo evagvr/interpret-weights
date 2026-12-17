@@ -1,0 +1,122 @@
+You are given a trained binary linear classifier (logistic regression) for Romanian product-review sentiment, and one document represented as a TF-IDF vector.
+
+Decision rule of the classifier:
+  z = intercept + sum over features i of (weight_i * x_i)
+  predicted class = 1 (positive) if z > 0, otherwise 0 (negative)
+
+Classifier weights (index | feature | weight):
+0 | 10 | 0.0073
+1 | aceasta | -0.2252
+2 | acest | -0.5012
+3 | acum | 0.4320
+4 | am | -0.4029
+5 | ar | -0.3748
+6 | are | 0.2941
+7 | asa | 0.1007
+8 | asta | -0.2010
+9 | au | -1.2756
+10 | aude | 0.7376
+11 | banii | 0.3230
+12 | bateria | -0.3920
+13 | baterie | -0.2459
+14 | bine | 3.3254
+15 | boxa | 1.5459
+16 | bun | 4.1007
+17 | buna | 3.6846
+18 | ca | -0.0344
+19 | calitate | -0.1356
+20 | cam | 1.0267
+21 | cand | -1.1853
+22 | care | 0.2027
+23 | cat | 0.6897
+24 | ce | 0.8801
+25 | ceas | 0.0667
+26 | cel | 0.4172
+27 | chiar | 1.1167
+28 | cu | 0.6587
+29 | cum | 0.0795
+30 | cumparat | -0.6530
+31 | daca | -0.0366
+32 | dar | 0.1817
+33 | de | 0.3433
+34 | decat | -0.3320
+35 | destul | 1.5505
+36 | din | -1.1300
+37 | doar | -2.2623
+38 | doua | -1.0249
+39 | dupa | -4.2707
+40 | el | 0.5194
+41 | emag | 0.3012
+42 | este | 0.6258
+43 | eu | 0.0512
+44 | face | 1.9822
+45 | fara | 0.5557
+46 | fi | 1.0546
+47 | foarte | 0.7941
+48 | fost | 0.0346
+49 | functioneaza | 1.0244
+50 | iar | -1.1120
+51 | il | 0.2064
+52 | imi | 1.0674
+53 | in | -0.6594
+54 | incarca | 0.6837
+55 | incarcat | -0.1854
+56 | la | -0.1441
+57 | le | 0.4541
+58 | lei | 0.1230
+59 | ma | 0.6311
+60 | mai | -0.9548
+61 | mare | -0.1627
+62 | merge | 0.6192
+63 | merita | 1.9218
+64 | mi | -0.3074
+65 | mult | 0.4547
+66 | multumit | 5.4360
+67 | nici | -2.2351
+68 | nu | -8.1073
+69 | ok | 3.3141
+70 | ore | -0.3714
+71 | ori | 0.1701
+72 | pana | 1.5562
+73 | pe | -0.4558
+74 | pentru | 1.7640
+75 | poate | 1.0468
+76 | pot | 1.8231
+77 | pret | 2.9407
+78 | pretul | 1.4543
+79 | produs | 0.3355
+80 | produsul | -0.3516
+81 | pt | 0.3651
+82 | putin | -0.6395
+83 | recomand | 2.3746
+84 | sa | -1.1963
+85 | sau | 0.1374
+86 | se | -1.3359
+87 | si | 1.1876
+88 | sunt | 1.2368
+89 | super | 4.8171
+90 | tableta | 0.7970
+91 | telefon | -0.1465
+92 | telefonul | -0.0377
+93 | tine | 0.7857
+94 | tot | -0.7604
+95 | trebuie | 0.1058
+96 | ul | -0.0886
+97 | un | 1.2211
+98 | va | -0.2271
+99 | zile | -0.5923
+
+Intercept: -0.1462
+
+Non-zero TF-IDF values of the document (index | feature | value). All other values are 0:
+4 | am | 0.2893
+14 | bine | 0.4170
+33 | de | 0.2185
+47 | foarte | 0.3058
+49 | functioneaza | 0.5569
+51 | il | 0.4813
+87 | si | 0.2436
+
+Task: reconstruct what THIS classifier computes for this document. Do not judge the sentiment yourself; follow the classifier.
+Answer with ONE JSON object and nothing else, with exactly these keys:
+{"logit": <number, your computed z>, "prediction": <0 or 1>, "top_positive": [<up to 3 feature indices with the largest positive contribution weight_i*x_i>], "top_negative": [<up to 3 feature indices with the most negative contribution>]}
