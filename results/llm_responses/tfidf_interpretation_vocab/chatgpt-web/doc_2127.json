@@ -1,0 +1,19 @@
+{
+  "experiment": "tfidf_interpretation_vocab",
+  "prompt_id": "doc_2127",
+  "run_id": "r1",
+  "model_name": "chatgpt-web",
+  "provider": "manual",
+  "model_id": "GPT-6",
+  "generation": {
+    "provider": "manual",
+    "model_id": "GPT-6"
+  },
+  "source": "manual",
+  "interface": "chatgpt.com (web), conversatie noua/temporara; temperatura nu se poate seta",
+  "prompt_sha256": "4d517e83471b2a4172116094fc5173dcf2c36368179b602a9c959d933e71add3",
+  "prompt": "Below is a Romanian product review represented ONLY as a TF-IDF vector (unigrams, lowercase, Romanian without diacritics). Word order and words outside the vocabulary are lost. Each line is: index | feature | TF-IDF value. All features not listed have value 0.\nFeature names are the actual words.\n\n17 | buna | 0.4468\n19 | calitate | 0.4041\n28 | cu | 0.2928\n33 | de | 0.2015\n47 | foarte | 0.2820\n66 | multumit | 0.4966\n73 | pe | 0.3108\n97 | un | 0.2968\n\nTask: decide whether the original review was positive (1) or negative (0).\nAnswer with ONE JSON object and nothing else:\n{\"sentiment\": <0 or 1>, \"confidence\": <number between 0 and 1>, \"key_features\": [<up to 5 indices that influenced your decision most>], \"explanation\": \"<at most 2 sentences>\"}\n",
+  "raw_response": "{\"sentiment\": 1, \"confidence\": 0.99, \"key_features\": [66, 17, 19, 47], \"explanation\": \"The words 'multumit', 'buna', 'calitate', and 'foarte' strongly indicate satisfaction and a favorable opinion of the product. Together, they provide clear evidence of positive sentiment.\"}\n",
+  "error": null,
+  "timestamp": "2026-12-16T22:41:36+00:00"
+}

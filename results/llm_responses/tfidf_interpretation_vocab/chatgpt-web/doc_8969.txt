@@ -1,0 +1,6 @@
+{
+  "sentiment": 0,
+  "confidence": 0.56,
+  "key_features": [68, 92, 32, 5, 6],
+  "explanation": "The presence of 'nu' (not) and the contrastive 'dar' (but), alongside references to the phone, weakly suggests dissatisfaction. However, sentiment-bearing words and word order are unavailable, so the prediction has low confidence."
+}

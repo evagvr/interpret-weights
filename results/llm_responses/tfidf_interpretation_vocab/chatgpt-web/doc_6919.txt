@@ -1,0 +1,1 @@
+{"sentiment":1,"confidence":0.78,"key_features":[83,51],"explanation":"The feature \"recomand\" (I recommend) is a strong positive sentiment indicator. However, the missing word order and potentially lost negation make the prediction somewhat uncertain."}

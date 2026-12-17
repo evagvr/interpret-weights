@@ -1,0 +1,19 @@
+{
+  "experiment": "tfidf_interpretation_vocab",
+  "prompt_id": "doc_8969",
+  "run_id": "r1",
+  "model_name": "chatgpt-web",
+  "provider": "manual",
+  "model_id": "GPT-6",
+  "generation": {
+    "provider": "manual",
+    "model_id": "GPT-6"
+  },
+  "source": "manual",
+  "interface": "chatgpt.com (web), conversatie noua/temporara; temperatura nu se poate seta",
+  "prompt_sha256": "297bfdac4c406159c1bc3b49cb2f6531551985269cacf90353f85fd0e89884f3",
+  "prompt": "Below is a Romanian product review represented ONLY as a TF-IDF vector (unigrams, lowercase, Romanian without diacritics). Word order and words outside the vocabulary are lost. Each line is: index | feature | TF-IDF value. All features not listed have value 0.\nFeature names are the actual words.\n\n2 | acest | 0.1667\n4 | am | 0.0957\n5 | ar | 0.1934\n6 | are | 0.1432\n23 | cat | 0.1869\n24 | ce | 0.2849\n28 | cu | 0.1051\n32 | dar | 0.1324\n33 | de | 0.2892\n42 | este | 0.1042\n44 | face | 0.1721\n46 | fi | 0.3542\n52 | imi | 0.1787\n53 | in | 0.3002\n56 | la | 0.0916\n68 | nu | 0.2342\n71 | ori | 0.1852\n84 | sa | 0.1077\n86 | se | 0.2842\n87 | si | 0.4031\n92 | telefonul | 0.1586\n97 | un | 0.1065\n\nTask: decide whether the original review was positive (1) or negative (0).\nAnswer with ONE JSON object and nothing else:\n{\"sentiment\": <0 or 1>, \"confidence\": <number between 0 and 1>, \"key_features\": [<up to 5 indices that influenced your decision most>], \"explanation\": \"<at most 2 sentences>\"}\n",
+  "raw_response": "{\n  \"sentiment\": 0,\n  \"confidence\": 0.56,\n  \"key_features\": [68, 92, 32, 5, 6],\n  \"explanation\": \"The presence of 'nu' (not) and the contrastive 'dar' (but), alongside references to the phone, weakly suggests dissatisfaction. However, sentiment-bearing words and word order are unavailable, so the prediction has low confidence.\"\n}\n",
+  "error": null,
+  "timestamp": "2026-12-16T22:41:36+00:00"
+}

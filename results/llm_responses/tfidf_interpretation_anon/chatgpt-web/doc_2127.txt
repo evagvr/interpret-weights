@@ -1,0 +1,1 @@
+{"sentiment": 1, "confidence": 0.5, "key_features": [66, 17, 19, 73, 28], "explanation": "The feature names are anonymized, so their sentiment meaning cannot be determined. The classification is an uncertain guess based only on the TF-IDF values."}

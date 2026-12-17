@@ -1,0 +1,19 @@
+{
+  "experiment": "tfidf_interpretation_vocab",
+  "prompt_id": "doc_13994",
+  "run_id": "r1",
+  "model_name": "chatgpt-web",
+  "provider": "manual",
+  "model_id": "GPT-6",
+  "generation": {
+    "provider": "manual",
+    "model_id": "GPT-6"
+  },
+  "source": "manual",
+  "interface": "chatgpt.com (web), conversatie noua/temporara; temperatura nu se poate seta",
+  "prompt_sha256": "5916f59d3f8637597446c65d3b2cf9c96729b5b7bf0401fb8e86ad389faf2dbf",
+  "prompt": "Below is a Romanian product review represented ONLY as a TF-IDF vector (unigrams, lowercase, Romanian without diacritics). Word order and words outside the vocabulary are lost. Each line is: index | feature | TF-IDF value. All features not listed have value 0.\nFeature names are the actual words.\n\n2 | acest | 0.3422\n4 | am | 0.3931\n16 | bun | 0.0760\n18 | ca | 0.3258\n22 | care | 0.0662\n24 | ce | 0.1463\n26 | cel | 0.0984\n28 | cu | 0.1618\n29 | cum | 0.0942\n33 | de | 0.2227\n36 | din | 0.2736\n39 | dupa | 0.0704\n42 | este | 0.1069\n43 | eu | 0.0942\n45 | fara | 0.1833\n46 | fi | 0.0909\n48 | fost | 0.0892\n51 | il | 0.0818\n53 | in | 0.2055\n56 | la | 0.0940\n60 | mai | 0.1613\n61 | mare | 0.0898\n64 | mi | 0.0859\n67 | nici | 0.0786\n68 | nu | 0.2004\n73 | pe | 0.0573\n74 | pentru | 0.2604\n79 | produs | 0.0775\n84 | sa | 0.2212\n86 | se | 0.0486\n87 | si | 0.0828\n88 | sunt | 0.1398\n91 | telefon | 0.1679\n96 | ul | 0.0978\n99 | zile | 0.0914\n\nTask: decide whether the original review was positive (1) or negative (0).\nAnswer with ONE JSON object and nothing else:\n{\"sentiment\": <0 or 1>, \"confidence\": <number between 0 and 1>, \"key_features\": [<up to 5 indices that influenced your decision most>], \"explanation\": \"<at most 2 sentences>\"}\n",
+  "raw_response": "{\"sentiment\": 0, \"confidence\": 0.78, \"key_features\": [68, 45, 67, 4, 91], \"explanation\": \"The negative markers „nu”, „fara” and „nici” suggest dissatisfaction with the product. The weak positive signal from „bun” is outweighed by the negative wording, although the missing word order limits certainty.\"}\n",
+  "error": null,
+  "timestamp": "2026-12-16T22:41:36+00:00"
+}

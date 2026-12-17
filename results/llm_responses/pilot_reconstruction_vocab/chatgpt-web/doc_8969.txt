@@ -1,0 +1,6 @@
+{
+"logit": -0.73992924,
+  "prediction": 0,
+  "top_positive": [87, 46, 44],
+  "top_negative": [68, 86, 53]
+}

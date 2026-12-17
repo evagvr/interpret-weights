@@ -1,0 +1,1 @@
+{"sentiment": 0, "confidence": 0.78, "key_features": [68, 45, 67, 4, 91], "explanation": "The negative markers „nu”, „fara” and „nici” suggest dissatisfaction with the product. The weak positive signal from „bun” is outweighed by the negative wording, although the missing word order limits certainty."}

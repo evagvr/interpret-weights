@@ -1,0 +1,19 @@
+{
+  "experiment": "tfidf_interpretation_anon",
+  "prompt_id": "doc_8969",
+  "run_id": "r1",
+  "model_name": "chatgpt-web",
+  "provider": "manual",
+  "model_id": "GPT-6",
+  "generation": {
+    "provider": "manual",
+    "model_id": "GPT-6"
+  },
+  "source": "manual",
+  "interface": "chatgpt.com (web), conversatie noua/temporara; temperatura nu se poate seta",
+  "prompt_sha256": "ee23015637917b10895b8352a84908b0073351c20bd9435462be430842e1161e",
+  "prompt": "Below is a Romanian product review represented ONLY as a TF-IDF vector (unigrams, lowercase, Romanian without diacritics). Word order and words outside the vocabulary are lost. Each line is: index | feature | TF-IDF value. All features not listed have value 0.\nFeature names have been replaced by anonymous identifiers (f_000, f_001, ...).\n\n2 | f_002 | 0.1667\n4 | f_004 | 0.0957\n5 | f_005 | 0.1934\n6 | f_006 | 0.1432\n23 | f_023 | 0.1869\n24 | f_024 | 0.2849\n28 | f_028 | 0.1051\n32 | f_032 | 0.1324\n33 | f_033 | 0.2892\n42 | f_042 | 0.1042\n44 | f_044 | 0.1721\n46 | f_046 | 0.3542\n52 | f_052 | 0.1787\n53 | f_053 | 0.3002\n56 | f_056 | 0.0916\n68 | f_068 | 0.2342\n71 | f_071 | 0.1852\n84 | f_084 | 0.1077\n86 | f_086 | 0.2842\n87 | f_087 | 0.4031\n92 | f_092 | 0.1586\n97 | f_097 | 0.1065\n\nTask: decide whether the original review was positive (1) or negative (0).\nAnswer with ONE JSON object and nothing else:\n{\"sentiment\": <0 or 1>, \"confidence\": <number between 0 and 1>, \"key_features\": [<up to 5 indices that influenced your decision most>], \"explanation\": \"<at most 2 sentences>\"}\n",
+  "raw_response": "{\n  \"sentiment\": 1,\n  \"confidence\": 0.5,\n  \"key_features\": [],\n  \"explanation\": \"The sentiment cannot be reliably determined because the feature names are anonymized and their meanings are unavailable. The TF-IDF weights alone do not indicate whether the review is positive or negative.\"\n}\n",
+  "error": null,
+  "timestamp": "2026-12-16T22:41:36+00:00"
+}
