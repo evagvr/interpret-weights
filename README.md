@@ -8,7 +8,11 @@ testăm dacă LLM-urile pot **genera și repara** ponderi, **estima** accuracy-u
 
 ## Raport
 
+[`report/Can_Language_Models_read_and_interpret_weights_.pdf`](report/Can_Language_Models_read_and_interpret_weights_.pdf)
 
+## Prezentare
+
+[`presentation/interpret_weights-presentation.pptx`](presentation/interpret_weights-presentation.pptx).
 
 
 Instalarea și rularea pas cu pas sunt în [`START_HERE.md`](START_HERE.md).
