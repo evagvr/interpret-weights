@@ -1,0 +1,27 @@
+{
+  "analyzer": "word",
+  "binary": false,
+  "decode_error": "strict",
+  "encoding": "utf-8",
+  "input": "content",
+  "lowercase": true,
+  "max_df": 1.0,
+  "max_features": 1000,
+  "min_df": 1,
+  "ngram_range": [
+    1,
+    1
+  ],
+  "norm": "l2",
+  "preprocessor": null,
+  "smooth_idf": true,
+  "stop_words": null,
+  "strip_accents": null,
+  "sublinear_tf": false,
+  "token_pattern": "(?u)\\b\\w\\w+\\b",
+  "tokenizer": null,
+  "use_idf": true,
+  "vocabulary": null,
+  "n_features_actual": 1000,
+  "fitted_on": "train (fara validation si test)"
+}

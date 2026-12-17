@@ -1,0 +1,20 @@
+{
+  "experiment": "accuracy_estimation_weights_vocab",
+  "prompt_id": "lr_variant_V4",
+  "run_id": "r1",
+  "model_name": "gemini",
+  "provider": "gemini",
+  "model_id": "gemini-3.5-flash-lite",
+  "generation": {
+    "provider": "gemini",
+    "model_id": "gemini-3.5-flash-lite",
+    "temperature": 0.0
+  },
+  "source": "api",
+  "interface": "API Google AI Studio (generateContent); temperature din config",
+  "prompt_sha256": "627f31386726c8e10d8ce3d4c9dd5d4522dc6b44cbac0161a8990368e9c0a04f",
+  "prompt": "A binary linear classifier (class 1 = positive, class 0 = negative) was trained for sentiment classification of Romanian product reviews, using TF-IDF features. It will be evaluated on a held-out set of reviews that you do not see. The held-out set is approximately balanced between the two classes.\n\nDecision rule: z = intercept + sum over i of (weight_i * x_i); predict 1 if z > 0, else 0.\n\nInformation available to you:\nWeights (index | feature | weight):\n0 | 10 | 0.0073\n1 | aceasta | -0.2252\n2 | acest | -0.5012\n3 | acum | 0.4320\n4 | am | -0.4029\n5 | ar | -0.3748\n6 | are | 0.2941\n7 | asa | 0.1007\n8 | asta | -0.2010\n9 | au | -1.2756\n10 | aude | 0.7376\n11 | banii | 0.3230\n12 | bateria | -0.3920\n13 | baterie | -0.2459\n14 | bine | 3.3254\n15 | boxa | 1.5459\n16 | bun | 4.1007\n17 | buna | 3.6846\n18 | ca | -0.0344\n19 | calitate | -0.1356\n20 | cam | 1.0267\n21 | cand | -1.1853\n22 | care | 0.2027\n23 | cat | 0.6897\n24 | ce | 0.8801\n25 | ceas | 0.0667\n26 | cel | 0.4172\n27 | chiar | 1.1167\n28 | cu | 0.6587\n29 | cum | 0.0795\n30 | cumparat | -0.6530\n31 | daca | -0.0366\n32 | dar | 0.1817\n33 | de | 0.3433\n34 | decat | -0.3320\n35 | destul | 1.5505\n36 | din | -1.1300\n37 | doar | -2.2623\n38 | doua | -1.0249\n39 | dupa | -4.2707\n40 | el | 0.5194\n41 | emag | 0.3012\n42 | este | 0.6258\n43 | eu | 0.0512\n44 | face | 1.9822\n45 | fara | 0.5557\n46 | fi | 1.0546\n47 | foarte | 0.7941\n48 | fost | 0.0346\n49 | functioneaza | 1.0244\n50 | iar | -1.1120\n51 | il | 0.2064\n52 | imi | 1.0674\n53 | in | -0.6594\n54 | incarca | 0.6837\n55 | incarcat | -0.1854\n56 | la | -0.1441\n57 | le | 0.4541\n58 | lei | 0.1230\n59 | ma | 0.6311\n60 | mai | -0.9548\n61 | mare | -0.1627\n62 | merge | 0.6192\n63 | merita | 1.9218\n64 | mi | -0.3074\n65 | mult | 0.4547\n66 | multumit | 5.4360\n67 | nici | -2.2351\n68 | nu | -8.1073\n69 | ok | 3.3141\n70 | ore | -0.3714\n71 | ori | 0.1701\n72 | pana | 1.5562\n73 | pe | -0.4558\n74 | pentru | 1.7640\n75 | poate | 1.0468\n76 | pot | 1.8231\n77 | pret | 2.9407\n78 | pretul | 1.4543\n79 | produs | 0.3355\n80 | produsul | -0.3516\n81 | pt | 0.3651\n82 | putin | -0.6395\n83 | recomand | 2.3746\n84 | sa | -1.1963\n85 | sau | 0.1374\n86 | se | -1.3359\n87 | si | 1.1876\n88 | sunt | 1.2368\n89 | super | 4.8171\n90 | tableta | 0.7970\n91 | telefon | -0.1465\n92 | telefonul | -0.0377\n93 | tine | 0.7857\n94 | tot | -0.7604\n95 | trebuie | 0.1058\n96 | ul | -0.0886\n97 | un | 1.2211\n98 | va | -0.2271\n99 | zile | -0.5923\n\nIntercept: -0.1462\n\nTask: estimate the accuracy (fraction of correctly classified reviews, between 0 and 1) of this classifier on the held-out set.\nAnswer with ONE JSON object and nothing else:\n{\"estimated_accuracy\": <number between 0 and 1>, \"reasoning\": \"<at most 3 sentences>\"}\n",
+  "raw_response": "```json\n{\"estimated_accuracy\": 0.84, \"reasoning\": \"The model features strong positive sentiment indicators like 'multumit' (5.44), 'super' (4.82), 'bun' (4.10), and 'recomand' (2.37), alongside a very strong negation term 'nu' (-8.11) that effectively captures negative sentiment in Romanian reviews. Given clear lexical separation for polarity and a balanced test set, the linear classifier should perform quite well, achieving around 84% accuracy.\"}\n```",
+  "error": null,
+  "timestamp": "2026-12-14T15:55:42+00:00"
+}

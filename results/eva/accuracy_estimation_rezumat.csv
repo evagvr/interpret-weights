@@ -1,0 +1,3 @@
+condiție,n_valid,n_total,MAE_LLM,MAE_baseline
+weights_anonymized,4,4,0.179,0.197
+weights_vocab,4,4,0.168,0.197

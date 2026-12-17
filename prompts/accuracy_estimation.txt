@@ -1,0 +1,10 @@
+A binary linear classifier (class 1 = positive, class 0 = negative) was trained for sentiment classification of Romanian product reviews, using TF-IDF features. It will be evaluated on a held-out set of reviews that you do not see. The held-out set is approximately balanced between the two classes.
+
+Decision rule: z = intercept + sum over i of (weight_i * x_i); predict 1 if z > 0, else 0.
+
+Information available to you:
+$information
+
+Task: estimate the accuracy (fraction of correctly classified reviews, between 0 and 1) of this classifier on the held-out set.
+Answer with ONE JSON object and nothing else:
+{"estimated_accuracy": <number between 0 and 1>, "reasoning": "<at most 3 sentences>"}

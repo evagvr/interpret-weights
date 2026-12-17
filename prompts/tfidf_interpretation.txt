@@ -1,0 +1,8 @@
+Below is a Romanian product review represented ONLY as a TF-IDF vector (unigrams, lowercase, Romanian without diacritics). Word order and words outside the vocabulary are lost. Each line is: index | feature | TF-IDF value. All features not listed have value 0.
+$vocab_note
+
+$vector_table
+
+Task: decide whether the original review was positive (1) or negative (0).
+Answer with ONE JSON object and nothing else:
+{"sentiment": <0 or 1>, "confidence": <number between 0 and 1>, "key_features": [<up to 5 indices that influenced your decision most>], "explanation": "<at most 2 sentences>"}

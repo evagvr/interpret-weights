@@ -1,0 +1,17 @@
+# Chei API
+.env
+*.key
+
+# Datele brute se descarca automat (licenta CC BY-NC-SA 4.0, nu le redistribuim)
+data/
+
+# Python / Jupyter / IDE
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store

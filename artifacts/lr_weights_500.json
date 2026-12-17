@@ -1,0 +1,2553 @@
+{
+  "weights": [
+    {
+      "index": 0,
+      "feature": "10",
+      "weight": -0.27806443699652145
+    },
+    {
+      "index": 1,
+      "feature": "100",
+      "weight": 0.7703684678490611
+    },
+    {
+      "index": 2,
+      "feature": "12",
+      "weight": -0.1540087214258914
+    },
+    {
+      "index": 3,
+      "feature": "15",
+      "weight": -0.48096806779202206
+    },
+    {
+      "index": 4,
+      "feature": "20",
+      "weight": -0.640234385926492
+    },
+    {
+      "index": 5,
+      "feature": "30",
+      "weight": -0.547106141807298
+    },
+    {
+      "index": 6,
+      "feature": "40",
+      "weight": -0.5633170036508032
+    },
+    {
+      "index": 7,
+      "feature": "50",
+      "weight": -1.1412102517830485
+    },
+    {
+      "index": 8,
+      "feature": "abia",
+      "weight": -1.5108736554093025
+    },
+    {
+      "index": 9,
+      "feature": "aceasta",
+      "weight": -0.5888579285491112
+    },
+    {
+      "index": 10,
+      "feature": "aceeasi",
+      "weight": -0.733390946245399
+    },
+    {
+      "index": 11,
+      "feature": "acelasi",
+      "weight": -0.12125805036341647
+    },
+    {
+      "index": 12,
+      "feature": "acest",
+      "weight": -0.8188201592239852
+    },
+    {
+      "index": 13,
+      "feature": "acesta",
+      "weight": 0.06613190199796698
+    },
+    {
+      "index": 14,
+      "feature": "aceste",
+      "weight": -0.744526224971874
+    },
+    {
+      "index": 15,
+      "feature": "achizitie",
+      "weight": 0.8365719303047149
+    },
+    {
+      "index": 16,
+      "feature": "achizitionat",
+      "weight": 0.1652939383206909
+    },
+    {
+      "index": 17,
+      "feature": "acum",
+      "weight": 0.8631905824869368
+    },
+    {
+      "index": 18,
+      "feature": "acumulator",
+      "weight": -0.26433582624292074
+    },
+    {
+      "index": 19,
+      "feature": "acumulatorul",
+      "weight": 0.08611273988295805
+    },
+    {
+      "index": 20,
+      "feature": "adica",
+      "weight": 0.12472833860645163
+    },
+    {
+      "index": 21,
+      "feature": "afara",
+      "weight": -0.7748830314819058
+    },
+    {
+      "index": 22,
+      "feature": "ai",
+      "weight": 0.3156395108522579
+    },
+    {
+      "index": 23,
+      "feature": "aici",
+      "weight": 1.0740528470750563
+    },
+    {
+      "index": 24,
+      "feature": "ajuns",
+      "weight": 0.5304267502259618
+    },
+    {
+      "index": 25,
+      "feature": "al",
+      "weight": 0.22109896964998255
+    },
+    {
+      "index": 26,
+      "feature": "ales",
+      "weight": 1.3788972123690642
+    },
+    {
+      "index": 27,
+      "feature": "alt",
+      "weight": -1.362654227214765
+    },
+    {
+      "index": 28,
+      "feature": "alta",
+      "weight": -0.6885258508316198
+    },
+    {
+      "index": 29,
+      "feature": "alte",
+      "weight": 0.5417745811312905
+    },
+    {
+      "index": 30,
+      "feature": "altfel",
+      "weight": 0.6846924800450183
+    },
+    {
+      "index": 31,
+      "feature": "am",
+      "weight": 0.22070162819464423
+    },
+    {
+      "index": 32,
+      "feature": "ambele",
+      "weight": 0.07074349984255743
+    },
+    {
+      "index": 33,
+      "feature": "an",
+      "weight": 0.4911665394683892
+    },
+    {
+      "index": 34,
+      "feature": "android",
+      "weight": -0.004604946665666731
+    },
+    {
+      "index": 35,
+      "feature": "ani",
+      "weight": -0.1368786397649874
+    },
+    {
+      "index": 36,
+      "feature": "apa",
+      "weight": 1.1569525705169679
+    },
+    {
+      "index": 37,
+      "feature": "apare",
+      "weight": 0.2475537752456668
+    },
+    {
+      "index": 38,
+      "feature": "aplicatia",
+      "weight": 0.3327499748473076
+    },
+    {
+      "index": 39,
+      "feature": "aplicatie",
+      "weight": 0.897928667261427
+    },
+    {
+      "index": 40,
+      "feature": "aplicatii",
+      "weight": 0.5962185619278106
+    },
+    {
+      "index": 41,
+      "feature": "apoi",
+      "weight": -0.9989071788229352
+    },
+    {
+      "index": 42,
+      "feature": "apple",
+      "weight": 1.2120035605446555
+    },
+    {
+      "index": 43,
+      "feature": "aproape",
+      "weight": -0.21924375858623088
+    },
+    {
+      "index": 44,
+      "feature": "aprox",
+      "weight": 0.7432031084070324
+    },
+    {
+      "index": 45,
+      "feature": "aproximativ",
+      "weight": 0.7704117267574266
+    },
+    {
+      "index": 46,
+      "feature": "ar",
+      "weight": -0.3126198868403861
+    },
+    {
+      "index": 47,
+      "feature": "arata",
+      "weight": -0.908719511301908
+    },
+    {
+      "index": 48,
+      "feature": "are",
+      "weight": 0.02552033706510513
+    },
+    {
+      "index": 49,
+      "feature": "as",
+      "weight": -0.5487494356142114
+    },
+    {
+      "index": 50,
+      "feature": "asa",
+      "weight": 0.06180746015775497
+    },
+    {
+      "index": 51,
+      "feature": "asemenea",
+      "weight": -0.3078838968708365
+    },
+    {
+      "index": 52,
+      "feature": "aspect",
+      "weight": 0.5518182470666186
+    },
+    {
+      "index": 53,
+      "feature": "asta",
+      "weight": -0.07882095039766016
+    },
+    {
+      "index": 54,
+      "feature": "astept",
+      "weight": 0.32414928906306156
+    },
+    {
+      "index": 55,
+      "feature": "asteptam",
+      "weight": 1.1899874420452226
+    },
+    {
+      "index": 56,
+      "feature": "astfel",
+      "weight": -0.15794558448256005
+    },
+    {
+      "index": 57,
+      "feature": "astia",
+      "weight": 0.7463014970364288
+    },
+    {
+      "index": 58,
+      "feature": "atat",
+      "weight": -0.7146074143926093
+    },
+    {
+      "index": 59,
+      "feature": "atentie",
+      "weight": 0.5103073311313922
+    },
+    {
+      "index": 60,
+      "feature": "atunci",
+      "weight": 1.4155159827915147
+    },
+    {
+      "index": 61,
+      "feature": "au",
+      "weight": -1.4405237827147948
+    },
+    {
+      "index": 62,
+      "feature": "aud",
+      "weight": -0.11696650572436833
+    },
+    {
+      "index": 63,
+      "feature": "aude",
+      "weight": 0.815200376853347
+    },
+    {
+      "index": 64,
+      "feature": "autonomie",
+      "weight": 0.145567738409044
+    },
+    {
+      "index": 65,
+      "feature": "avand",
+      "weight": 0.4944794455692038
+    },
+    {
+      "index": 66,
+      "feature": "avea",
+      "weight": 0.0685248835687364
+    },
+    {
+      "index": 67,
+      "feature": "aveam",
+      "weight": 0.3179075154121981
+    },
+    {
+      "index": 68,
+      "feature": "aveti",
+      "weight": 0.9762779597632326
+    },
+    {
+      "index": 69,
+      "feature": "avut",
+      "weight": 1.7374501603543824
+    },
+    {
+      "index": 70,
+      "feature": "azi",
+      "weight": -0.5569555772907294
+    },
+    {
+      "index": 71,
+      "feature": "bani",
+      "weight": -2.00111765215849
+    },
+    {
+      "index": 72,
+      "feature": "banii",
+      "weight": 0.0056581307308105865
+    },
+    {
+      "index": 73,
+      "feature": "bass",
+      "weight": 1.694912864690722
+    },
+    {
+      "index": 74,
+      "feature": "bateria",
+      "weight": 0.1924591648004291
+    },
+    {
+      "index": 75,
+      "feature": "baterie",
+      "weight": -0.04593572931783411
+    },
+    {
+      "index": 76,
+      "feature": "bateriei",
+      "weight": -0.04192474123497653
+    },
+    {
+      "index": 77,
+      "feature": "bine",
+      "weight": 4.0800959240336425
+    },
+    {
+      "index": 78,
+      "feature": "blocheaza",
+      "weight": -1.7152701858163182
+    },
+    {
+      "index": 79,
+      "feature": "bluetooth",
+      "weight": -0.002321816063913136
+    },
+    {
+      "index": 80,
+      "feature": "boxa",
+      "weight": 1.2386039913886604
+    },
+    {
+      "index": 81,
+      "feature": "bratara",
+      "weight": 0.05122580608866126
+    },
+    {
+      "index": 82,
+      "feature": "bun",
+      "weight": 5.12065170883614
+    },
+    {
+      "index": 83,
+      "feature": "buna",
+      "weight": 4.028996354398407
+    },
+    {
+      "index": 84,
+      "feature": "bune",
+      "weight": 1.769207069301397
+    },
+    {
+      "index": 85,
+      "feature": "butonul",
+      "weight": -0.5774925032901174
+    },
+    {
+      "index": 86,
+      "feature": "ca",
+      "weight": -0.23118610156984096
+    },
+    {
+      "index": 87,
+      "feature": "cablu",
+      "weight": 0.04247035192755198
+    },
+    {
+      "index": 88,
+      "feature": "cablul",
+      "weight": -0.4190361875588356
+    },
+    {
+      "index": 89,
+      "feature": "cadou",
+      "weight": 0.14181272326327127
+    },
+    {
+      "index": 90,
+      "feature": "calitate",
+      "weight": 1.3751782531757086
+    },
+    {
+      "index": 91,
+      "feature": "calitatea",
+      "weight": 0.5519839458237362
+    },
+    {
+      "index": 92,
+      "feature": "calitativ",
+      "weight": 0.28503291269457365
+    },
+    {
+      "index": 93,
+      "feature": "cam",
+      "weight": 1.8461443118848004
+    },
+    {
+      "index": 94,
+      "feature": "camera",
+      "weight": 0.16535022220057863
+    },
+    {
+      "index": 95,
+      "feature": "cand",
+      "weight": -1.1052123364819686
+    },
+    {
+      "index": 96,
+      "feature": "capacitate",
+      "weight": 0.8432999783978768
+    },
+    {
+      "index": 97,
+      "feature": "capacitatea",
+      "weight": 0.508437010101324
+    },
+    {
+      "index": 98,
+      "feature": "carcasa",
+      "weight": -0.2431749615249344
+    },
+    {
+      "index": 99,
+      "feature": "card",
+      "weight": 0.18996971023321121
+    },
+    {
+      "index": 100,
+      "feature": "cardul",
+      "weight": -0.6788340018984671
+    },
+    {
+      "index": 101,
+      "feature": "care",
+      "weight": -0.09898700614529074
+    },
+    {
+      "index": 102,
+      "feature": "cartela",
+      "weight": -0.4128252998214601
+    },
+    {
+      "index": 103,
+      "feature": "casca",
+      "weight": -1.0498338225045214
+    },
+    {
+      "index": 104,
+      "feature": "casti",
+      "weight": -0.9846568493120681
+    },
+    {
+      "index": 105,
+      "feature": "castile",
+      "weight": 0.4734046345213626
+    },
+    {
+      "index": 106,
+      "feature": "cat",
+      "weight": 0.49944142605413083
+    },
+    {
+      "index": 107,
+      "feature": "cateva",
+      "weight": -1.3760063735907122
+    },
+    {
+      "index": 108,
+      "feature": "cauza",
+      "weight": -0.03216403175764271
+    },
+    {
+      "index": 109,
+      "feature": "ce",
+      "weight": 0.7515510829403893
+    },
+    {
+      "index": 110,
+      "feature": "cea",
+      "weight": -0.2503441837273132
+    },
+    {
+      "index": 111,
+      "feature": "ceas",
+      "weight": 0.35666913294103886
+    },
+    {
+      "index": 112,
+      "feature": "ceasul",
+      "weight": -0.6212618739233637
+    },
+    {
+      "index": 113,
+      "feature": "ceasului",
+      "weight": -0.04343621973725879
+    },
+    {
+      "index": 114,
+      "feature": "ceea",
+      "weight": -0.6130239324005032
+    },
+    {
+      "index": 115,
+      "feature": "cei",
+      "weight": 0.563673756222769
+    },
+    {
+      "index": 116,
+      "feature": "cel",
+      "weight": 1.0269894858001143
+    },
+    {
+      "index": 117,
+      "feature": "cele",
+      "weight": 0.3694004394471049
+    },
+    {
+      "index": 118,
+      "feature": "celor",
+      "weight": 0.4422753492485909
+    },
+    {
+      "index": 119,
+      "feature": "ceva",
+      "weight": -0.4401799352856214
+    },
+    {
+      "index": 120,
+      "feature": "charge",
+      "weight": 0.2523259045904311
+    },
+    {
+      "index": 121,
+      "feature": "chiar",
+      "weight": 1.1360767963396672
+    },
+    {
+      "index": 122,
+      "feature": "chinezarie",
+      "weight": -2.7064472596390203
+    },
+    {
+      "index": 123,
+      "feature": "ci",
+      "weight": -0.2444850998502136
+    },
+    {
+      "index": 124,
+      "feature": "cineva",
+      "weight": -0.21585100191904086
+    },
+    {
+      "index": 125,
+      "feature": "clar",
+      "weight": 2.7334805351646088
+    },
+    {
+      "index": 126,
+      "feature": "comanda",
+      "weight": 0.8513098183897144
+    },
+    {
+      "index": 127,
+      "feature": "comandat",
+      "weight": -0.994267207161897
+    },
+    {
+      "index": 128,
+      "feature": "complet",
+      "weight": -0.24204810459960402
+    },
+    {
+      "index": 129,
+      "feature": "concluzie",
+      "weight": -0.5214535356158015
+    },
+    {
+      "index": 130,
+      "feature": "conectat",
+      "weight": 0.5764154934054466
+    },
+    {
+      "index": 131,
+      "feature": "conecteaza",
+      "weight": -0.05057704744525146
+    },
+    {
+      "index": 132,
+      "feature": "conexiunea",
+      "weight": -0.9217998762250356
+    },
+    {
+      "index": 133,
+      "feature": "contra",
+      "weight": 0.9733633918438466
+    },
+    {
+      "index": 134,
+      "feature": "corect",
+      "weight": 0.41614068796554454
+    },
+    {
+      "index": 135,
+      "feature": "cred",
+      "weight": -0.024265803871214377
+    },
+    {
+      "index": 136,
+      "feature": "cu",
+      "weight": 0.2623185856377082
+    },
+    {
+      "index": 137,
+      "feature": "cum",
+      "weight": -0.18753222710198023
+    },
+    {
+      "index": 138,
+      "feature": "cumparat",
+      "weight": -0.25253533085790475
+    },
+    {
+      "index": 139,
+      "feature": "cumparati",
+      "weight": -0.6292589971145954
+    },
+    {
+      "index": 140,
+      "feature": "cutie",
+      "weight": -0.5712676699375439
+    },
+    {
+      "index": 141,
+      "feature": "da",
+      "weight": 0.6102685131553462
+    },
+    {
+      "index": 142,
+      "feature": "daca",
+      "weight": -0.19265760382226288
+    },
+    {
+      "index": 143,
+      "feature": "dai",
+      "weight": -0.7323866830630568
+    },
+    {
+      "index": 144,
+      "feature": "dar",
+      "weight": 0.3306126910619227
+    },
+    {
+      "index": 145,
+      "feature": "dat",
+      "weight": -0.7053615028737826
+    },
+    {
+      "index": 146,
+      "feature": "data",
+      "weight": -0.8224232959758278
+    },
+    {
+      "index": 147,
+      "feature": "date",
+      "weight": 0.44116313331725326
+    },
+    {
+      "index": 148,
+      "feature": "dau",
+      "weight": -0.797999237233949
+    },
+    {
+      "index": 149,
+      "feature": "de",
+      "weight": 0.7003528423052617
+    },
+    {
+      "index": 150,
+      "feature": "decat",
+      "weight": -0.18901896303696727
+    },
+    {
+      "index": 151,
+      "feature": "deci",
+      "weight": -0.8675912924175246
+    },
+    {
+      "index": 152,
+      "feature": "deconecteaza",
+      "weight": -1.647722825394339
+    },
+    {
+      "index": 153,
+      "feature": "defect",
+      "weight": -1.3036713278590264
+    },
+    {
+      "index": 154,
+      "feature": "degeaba",
+      "weight": -1.8908094423656319
+    },
+    {
+      "index": 155,
+      "feature": "deja",
+      "weight": -1.0000050748112332
+    },
+    {
+      "index": 156,
+      "feature": "deloc",
+      "weight": -2.9463000860950093
+    },
+    {
+      "index": 157,
+      "feature": "deoarece",
+      "weight": 0.2757690783083566
+    },
+    {
+      "index": 158,
+      "feature": "descarca",
+      "weight": -2.352439857593618
+    },
+    {
+      "index": 159,
+      "feature": "descriere",
+      "weight": 0.047151376800648716
+    },
+    {
+      "index": 160,
+      "feature": "desi",
+      "weight": -0.43011319847228946
+    },
+    {
+      "index": 161,
+      "feature": "design",
+      "weight": 0.7908266207870328
+    },
+    {
+      "index": 162,
+      "feature": "despre",
+      "weight": 0.2765122713993382
+    },
+    {
+      "index": 163,
+      "feature": "destul",
+      "weight": 1.359049868520562
+    },
+    {
+      "index": 164,
+      "feature": "device",
+      "weight": -0.19896967449430444
+    },
+    {
+      "index": 165,
+      "feature": "dezamagit",
+      "weight": -2.433886635057662
+    },
+    {
+      "index": 166,
+      "feature": "diferenta",
+      "weight": 0.16517786589876735
+    },
+    {
+      "index": 167,
+      "feature": "din",
+      "weight": -0.7342888396306506
+    },
+    {
+      "index": 168,
+      "feature": "display",
+      "weight": -0.09923984806314598
+    },
+    {
+      "index": 169,
+      "feature": "distanta",
+      "weight": -0.1110336200660137
+    },
+    {
+      "index": 170,
+      "feature": "doar",
+      "weight": -2.461738290474629
+    },
+    {
+      "index": 171,
+      "feature": "dorit",
+      "weight": -0.9211221312853061
+    },
+    {
+      "index": 172,
+      "feature": "doua",
+      "weight": -0.9079501465630656
+    },
+    {
+      "index": 173,
+      "feature": "dupa",
+      "weight": -4.01526701769743
+    },
+    {
+      "index": 174,
+      "feature": "dureaza",
+      "weight": 0.2744323694152539
+    },
+    {
+      "index": 175,
+      "feature": "ea",
+      "weight": 1.306299283271122
+    },
+    {
+      "index": 176,
+      "feature": "ecran",
+      "weight": -1.0512506735065337
+    },
+    {
+      "index": 177,
+      "feature": "ecranul",
+      "weight": -1.5648648629692072
+    },
+    {
+      "index": 178,
+      "feature": "ei",
+      "weight": 2.2068651461678037
+    },
+    {
+      "index": 179,
+      "feature": "el",
+      "weight": -0.025251695613673165
+    },
+    {
+      "index": 180,
+      "feature": "ele",
+      "weight": 0.3386761055855569
+    },
+    {
+      "index": 181,
+      "feature": "emag",
+      "weight": 0.2920271277398381
+    },
+    {
+      "index": 182,
+      "feature": "era",
+      "weight": -0.2712761167551123
+    },
+    {
+      "index": 183,
+      "feature": "este",
+      "weight": 0.8973941328148157
+    },
+    {
+      "index": 184,
+      "feature": "etc",
+      "weight": 0.20134344069851048
+    },
+    {
+      "index": 185,
+      "feature": "eu",
+      "weight": -0.06962121300100113
+    },
+    {
+      "index": 186,
+      "feature": "exact",
+      "weight": 1.640986543773918
+    },
+    {
+      "index": 187,
+      "feature": "excelent",
+      "weight": 6.1656284200941975
+    },
+    {
+      "index": 188,
+      "feature": "excelenta",
+      "weight": 2.929141738111073
+    },
+    {
+      "index": 189,
+      "feature": "exista",
+      "weight": 0.4553467071071132
+    },
+    {
+      "index": 190,
+      "feature": "extrem",
+      "weight": -0.27619716161660823
+    },
+    {
+      "index": 191,
+      "feature": "fac",
+      "weight": 0.1364038179491162
+    },
+    {
+      "index": 192,
+      "feature": "faca",
+      "weight": 0.4631132691157381
+    },
+    {
+      "index": 193,
+      "feature": "face",
+      "weight": 1.3967045807061063
+    },
+    {
+      "index": 194,
+      "feature": "faci",
+      "weight": 0.33240507374764217
+    },
+    {
+      "index": 195,
+      "feature": "facut",
+      "weight": -0.5819550052989007
+    },
+    {
+      "index": 196,
+      "feature": "facuta",
+      "weight": 0.2990562820344061
+    },
+    {
+      "index": 197,
+      "feature": "faptul",
+      "weight": -0.09281989034883
+    },
+    {
+      "index": 198,
+      "feature": "fara",
+      "weight": 0.3030583121905707
+    },
+    {
+      "index": 199,
+      "feature": "fast",
+      "weight": -0.22876609044829652
+    },
+    {
+      "index": 200,
+      "feature": "fata",
+      "weight": -0.07780341794627076
+    },
+    {
+      "index": 201,
+      "feature": "fel",
+      "weight": -0.15462980215415248
+    },
+    {
+      "index": 202,
+      "feature": "fi",
+      "weight": 0.841353017034191
+    },
+    {
+      "index": 203,
+      "feature": "fie",
+      "weight": 0.9898024910370131
+    },
+    {
+      "index": 204,
+      "feature": "fiecare",
+      "weight": 0.28739061045816217
+    },
+    {
+      "index": 205,
+      "feature": "fiind",
+      "weight": 0.058343469710866736
+    },
+    {
+      "index": 206,
+      "feature": "firma",
+      "weight": -0.04948835005006917
+    },
+    {
+      "index": 207,
+      "feature": "foarte",
+      "weight": 1.9411477343620867
+    },
+    {
+      "index": 208,
+      "feature": "folia",
+      "weight": -2.0555455637439004
+    },
+    {
+      "index": 209,
+      "feature": "folie",
+      "weight": -1.5090262049671206
+    },
+    {
+      "index": 210,
+      "feature": "folosesc",
+      "weight": 3.1749931956711275
+    },
+    {
+      "index": 211,
+      "feature": "folosesti",
+      "weight": -0.013296220123386038
+    },
+    {
+      "index": 212,
+      "feature": "folosi",
+      "weight": -0.20735331152687747
+    },
+    {
+      "index": 213,
+      "feature": "folosire",
+      "weight": -0.7899847418746022
+    },
+    {
+      "index": 214,
+      "feature": "folosit",
+      "weight": 0.5021289540745507
+    },
+    {
+      "index": 215,
+      "feature": "fost",
+      "weight": 0.34282115227973203
+    },
+    {
+      "index": 216,
+      "feature": "frumos",
+      "weight": -0.15649529577298787
+    },
+    {
+      "index": 217,
+      "feature": "functia",
+      "weight": 0.4412640325368743
+    },
+    {
+      "index": 218,
+      "feature": "functii",
+      "weight": 0.20330283085832992
+    },
+    {
+      "index": 219,
+      "feature": "functionat",
+      "weight": -1.8302724394585554
+    },
+    {
+      "index": 220,
+      "feature": "functioneaza",
+      "weight": 0.7102039777179453
+    },
+    {
+      "index": 221,
+      "feature": "galaxy",
+      "weight": -0.6468020293500875
+    },
+    {
+      "index": 222,
+      "feature": "garantie",
+      "weight": -1.3961404952830025
+    },
+    {
+      "index": 223,
+      "feature": "gps",
+      "weight": -0.4922772203357717
+    },
+    {
+      "index": 224,
+      "feature": "greu",
+      "weight": -1.7893956129602315
+    },
+    {
+      "index": 225,
+      "feature": "huawei",
+      "weight": -0.04589960129391532
+    },
+    {
+      "index": 226,
+      "feature": "husa",
+      "weight": 0.3625571285342075
+    },
+    {
+      "index": 227,
+      "feature": "iar",
+      "weight": -1.15582094920873
+    },
+    {
+      "index": 228,
+      "feature": "ieftin",
+      "weight": -0.407406040322
+    },
+    {
+      "index": 229,
+      "feature": "ii",
+      "weight": 0.29433810886579564
+    },
+    {
+      "index": 230,
+      "feature": "il",
+      "weight": -0.0944486414394086
+    },
+    {
+      "index": 231,
+      "feature": "imediat",
+      "weight": -0.2920254982042399
+    },
+    {
+      "index": 232,
+      "feature": "imi",
+      "weight": 0.5022488010099242
+    },
+    {
+      "index": 233,
+      "feature": "in",
+      "weight": -0.5118214034791227
+    },
+    {
+      "index": 234,
+      "feature": "inainte",
+      "weight": -0.07180614086253816
+    },
+    {
+      "index": 235,
+      "feature": "inapoi",
+      "weight": -2.353710469666001
+    },
+    {
+      "index": 236,
+      "feature": "inca",
+      "weight": 1.4343544703249282
+    },
+    {
+      "index": 237,
+      "feature": "incarc",
+      "weight": 0.9590054432976717
+    },
+    {
+      "index": 238,
+      "feature": "incarca",
+      "weight": 0.9102434606259808
+    },
+    {
+      "index": 239,
+      "feature": "incarcare",
+      "weight": 0.24874906986233578
+    },
+    {
+      "index": 240,
+      "feature": "incarcarea",
+      "weight": 0.5054526276936823
+    },
+    {
+      "index": 241,
+      "feature": "incarcari",
+      "weight": 0.9785783564680067
+    },
+    {
+      "index": 242,
+      "feature": "incarcat",
+      "weight": 0.18922008328628753
+    },
+    {
+      "index": 243,
+      "feature": "incarcator",
+      "weight": 0.23681282967950001
+    },
+    {
+      "index": 244,
+      "feature": "incarcatorul",
+      "weight": 0.187200871501153
+    },
+    {
+      "index": 245,
+      "feature": "incarce",
+      "weight": -1.2180701142832058
+    },
+    {
+      "index": 246,
+      "feature": "inceput",
+      "weight": -0.7151159028665741
+    },
+    {
+      "index": 247,
+      "feature": "incercat",
+      "weight": -1.3287788218239918
+    },
+    {
+      "index": 248,
+      "feature": "incet",
+      "weight": -1.8418583282761092
+    },
+    {
+      "index": 249,
+      "feature": "incredere",
+      "weight": 3.201575346566279
+    },
+    {
+      "index": 250,
+      "feature": "insa",
+      "weight": -0.17339038714915345
+    },
+    {
+      "index": 251,
+      "feature": "intr",
+      "weight": -0.01258295821145674
+    },
+    {
+      "index": 252,
+      "feature": "intra",
+      "weight": -0.2885551664450397
+    },
+    {
+      "index": 253,
+      "feature": "intre",
+      "weight": -0.40818511601233864
+    },
+    {
+      "index": 254,
+      "feature": "iphone",
+      "weight": -0.012310164397003286
+    },
+    {
+      "index": 255,
+      "feature": "isi",
+      "weight": 1.900646261002958
+    },
+    {
+      "index": 256,
+      "feature": "iti",
+      "weight": 0.04489657381614865
+    },
+    {
+      "index": 257,
+      "feature": "jbl",
+      "weight": 1.761743041012209
+    },
+    {
+      "index": 258,
+      "feature": "jos",
+      "weight": -0.6105734480937176
+    },
+    {
+      "index": 259,
+      "feature": "jumatate",
+      "weight": -0.4326641541082234
+    },
+    {
+      "index": 260,
+      "feature": "la",
+      "weight": -0.38553341640206334
+    },
+    {
+      "index": 261,
+      "feature": "langa",
+      "weight": -0.7261036126900355
+    },
+    {
+      "index": 262,
+      "feature": "lanterna",
+      "weight": 1.2192862261115776
+    },
+    {
+      "index": 263,
+      "feature": "laptop",
+      "weight": 0.08754355278394266
+    },
+    {
+      "index": 264,
+      "feature": "lasa",
+      "weight": -1.5468359274696732
+    },
+    {
+      "index": 265,
+      "feature": "le",
+      "weight": 0.5090874701758006
+    },
+    {
+      "index": 266,
+      "feature": "lei",
+      "weight": 0.2959702320092233
+    },
+    {
+      "index": 267,
+      "feature": "lipeste",
+      "weight": -0.7664895527542823
+    },
+    {
+      "index": 268,
+      "feature": "loc",
+      "weight": -1.076113751545771
+    },
+    {
+      "index": 269,
+      "feature": "lor",
+      "weight": 0.6123235945105034
+    },
+    {
+      "index": 270,
+      "feature": "luat",
+      "weight": -0.29983277978075346
+    },
+    {
+      "index": 271,
+      "feature": "lucru",
+      "weight": 0.22947783974270225
+    },
+    {
+      "index": 272,
+      "feature": "lui",
+      "weight": 0.6201144711533461
+    },
+    {
+      "index": 273,
+      "feature": "lumina",
+      "weight": 0.8793658396656386
+    },
+    {
+      "index": 274,
+      "feature": "luna",
+      "weight": -1.413337032572848
+    },
+    {
+      "index": 275,
+      "feature": "luni",
+      "weight": -1.4908758429384803
+    },
+    {
+      "index": 276,
+      "feature": "ma",
+      "weight": 0.3179786534026226
+    },
+    {
+      "index": 277,
+      "feature": "macar",
+      "weight": -1.4195710539104494
+    },
+    {
+      "index": 278,
+      "feature": "mah",
+      "weight": 0.44824463239587414
+    },
+    {
+      "index": 279,
+      "feature": "mai",
+      "weight": -0.8304690672604806
+    },
+    {
+      "index": 280,
+      "feature": "mana",
+      "weight": 0.004997056718660907
+    },
+    {
+      "index": 281,
+      "feature": "mare",
+      "weight": -0.5227130258187485
+    },
+    {
+      "index": 282,
+      "feature": "mari",
+      "weight": -0.21783230876018264
+    },
+    {
+      "index": 283,
+      "feature": "masina",
+      "weight": -0.19464858393108536
+    },
+    {
+      "index": 284,
+      "feature": "materiale",
+      "weight": 0.44264247790598243
+    },
+    {
+      "index": 285,
+      "feature": "maxim",
+      "weight": -1.2266587975067185
+    },
+    {
+      "index": 286,
+      "feature": "mea",
+      "weight": -0.24827234038598855
+    },
+    {
+      "index": 287,
+      "feature": "mele",
+      "weight": 1.135207593007062
+    },
+    {
+      "index": 288,
+      "feature": "merg",
+      "weight": 0.1700798928903097
+    },
+    {
+      "index": 289,
+      "feature": "merge",
+      "weight": 0.5351239787761621
+    },
+    {
+      "index": 290,
+      "feature": "merita",
+      "weight": 2.097245598144398
+    },
+    {
+      "index": 291,
+      "feature": "mers",
+      "weight": -0.7817260555573005
+    },
+    {
+      "index": 292,
+      "feature": "meu",
+      "weight": 0.2975220262413339
+    },
+    {
+      "index": 293,
+      "feature": "mi",
+      "weight": 0.06197427897329467
+    },
+    {
+      "index": 294,
+      "feature": "mic",
+      "weight": 0.34685071160495307
+    },
+    {
+      "index": 295,
+      "feature": "mica",
+      "weight": 0.467306095133664
+    },
+    {
+      "index": 296,
+      "feature": "mici",
+      "weight": 0.5486928651810496
+    },
+    {
+      "index": 297,
+      "feature": "microfonul",
+      "weight": -0.556963298410186
+    },
+    {
+      "index": 298,
+      "feature": "min",
+      "weight": -0.1928697239073266
+    },
+    {
+      "index": 299,
+      "feature": "mine",
+      "weight": 1.14030233206812
+    },
+    {
+      "index": 300,
+      "feature": "minus",
+      "weight": 1.3038922192660525
+    },
+    {
+      "index": 301,
+      "feature": "minute",
+      "weight": -1.4862485515632966
+    },
+    {
+      "index": 302,
+      "feature": "misca",
+      "weight": 0.6055980198637939
+    },
+    {
+      "index": 303,
+      "feature": "model",
+      "weight": 0.08559433069275765
+    },
+    {
+      "index": 304,
+      "feature": "momentul",
+      "weight": -0.2624717524456607
+    },
+    {
+      "index": 305,
+      "feature": "mufa",
+      "weight": -0.864970159982225
+    },
+    {
+      "index": 306,
+      "feature": "mult",
+      "weight": 0.33978648347559437
+    },
+    {
+      "index": 307,
+      "feature": "multe",
+      "weight": 1.1024210265944834
+    },
+    {
+      "index": 308,
+      "feature": "multumesc",
+      "weight": 1.4842497934135994
+    },
+    {
+      "index": 309,
+      "feature": "multumit",
+      "weight": 5.953497039839782
+    },
+    {
+      "index": 310,
+      "feature": "multumita",
+      "weight": 3.349960771524859
+    },
+    {
+      "index": 311,
+      "feature": "muzica",
+      "weight": -0.34114959468649264
+    },
+    {
+      "index": 312,
+      "feature": "nevoie",
+      "weight": 1.3365906446294853
+    },
+    {
+      "index": 313,
+      "feature": "nici",
+      "weight": -2.515580863367276
+    },
+    {
+      "index": 314,
+      "feature": "nicio",
+      "weight": 0.4960977713147421
+    },
+    {
+      "index": 315,
+      "feature": "nimic",
+      "weight": -1.1368315759998695
+    },
+    {
+      "index": 316,
+      "feature": "niste",
+      "weight": -0.3053526471957138
+    },
+    {
+      "index": 317,
+      "feature": "normal",
+      "weight": -0.7389960536597949
+    },
+    {
+      "index": 318,
+      "feature": "nota",
+      "weight": 2.239635577404489
+    },
+    {
+      "index": 319,
+      "feature": "nou",
+      "weight": -0.6127727567111797
+    },
+    {
+      "index": 320,
+      "feature": "nu",
+      "weight": -9.43441552760159
+    },
+    {
+      "index": 321,
+      "feature": "numai",
+      "weight": -1.0031691744860725
+    },
+    {
+      "index": 322,
+      "feature": "ok",
+      "weight": 3.8713248831218006
+    },
+    {
+      "index": 323,
+      "feature": "ora",
+      "weight": -0.37841262780943213
+    },
+    {
+      "index": 324,
+      "feature": "ore",
+      "weight": -0.3562601022402406
+    },
+    {
+      "index": 325,
+      "feature": "ori",
+      "weight": 0.21775708842787264
+    },
+    {
+      "index": 326,
+      "feature": "orice",
+      "weight": 0.23426414319738198
+    },
+    {
+      "index": 327,
+      "feature": "original",
+      "weight": -0.3090425884103057
+    },
+    {
+      "index": 328,
+      "feature": "originala",
+      "weight": -0.784885833524289
+    },
+    {
+      "index": 329,
+      "feature": "pacate",
+      "weight": -1.5664960952150113
+    },
+    {
+      "index": 330,
+      "feature": "pachet",
+      "weight": 0.16154911350412038
+    },
+    {
+      "index": 331,
+      "feature": "pana",
+      "weight": 1.64244118667141
+    },
+    {
+      "index": 332,
+      "feature": "pare",
+      "weight": 0.6273709769483833
+    },
+    {
+      "index": 333,
+      "feature": "parte",
+      "weight": 0.38669748573164064
+    },
+    {
+      "index": 334,
+      "feature": "partea",
+      "weight": -1.163062595351935
+    },
+    {
+      "index": 335,
+      "feature": "pasi",
+      "weight": -1.1341884267773756
+    },
+    {
+      "index": 336,
+      "feature": "pe",
+      "weight": -0.4423821387423479
+    },
+    {
+      "index": 337,
+      "feature": "pentru",
+      "weight": 1.3052679953955708
+    },
+    {
+      "index": 338,
+      "feature": "per",
+      "weight": 1.2042121315729704
+    },
+    {
+      "index": 339,
+      "feature": "perfect",
+      "weight": 5.057708712331674
+    },
+    {
+      "index": 340,
+      "feature": "peste",
+      "weight": 1.1938544637234387
+    },
+    {
+      "index": 341,
+      "feature": "pic",
+      "weight": 1.6953905923091712
+    },
+    {
+      "index": 342,
+      "feature": "place",
+      "weight": 2.7057281204406065
+    },
+    {
+      "index": 343,
+      "feature": "placut",
+      "weight": 1.8086112536211134
+    },
+    {
+      "index": 344,
+      "feature": "plastic",
+      "weight": -1.6599346927789065
+    },
+    {
+      "index": 345,
+      "feature": "plus",
+      "weight": -0.3907720680786168
+    },
+    {
+      "index": 346,
+      "feature": "poate",
+      "weight": 0.6360188337897932
+    },
+    {
+      "index": 347,
+      "feature": "pot",
+      "weight": 1.5325935454364747
+    },
+    {
+      "index": 348,
+      "feature": "poti",
+      "weight": 1.6402202972955449
+    },
+    {
+      "index": 349,
+      "feature": "potriveste",
+      "weight": 0.8233066997716604
+    },
+    {
+      "index": 350,
+      "feature": "poza",
+      "weight": -1.5653162055000744
+    },
+    {
+      "index": 351,
+      "feature": "poze",
+      "weight": -0.3667358424407328
+    },
+    {
+      "index": 352,
+      "feature": "practic",
+      "weight": 0.9398865858226068
+    },
+    {
+      "index": 353,
+      "feature": "prea",
+      "weight": -0.7455758167633891
+    },
+    {
+      "index": 354,
+      "feature": "pret",
+      "weight": 1.4843026518695241
+    },
+    {
+      "index": 355,
+      "feature": "pretul",
+      "weight": 1.5800407787156472
+    },
+    {
+      "index": 356,
+      "feature": "prima",
+      "weight": -0.8557758086055142
+    },
+    {
+      "index": 357,
+      "feature": "primit",
+      "weight": -1.0990115454564626
+    },
+    {
+      "index": 358,
+      "feature": "primul",
+      "weight": 0.1551245082211241
+    },
+    {
+      "index": 359,
+      "feature": "prin",
+      "weight": 0.22664682135639624
+    },
+    {
+      "index": 360,
+      "feature": "prindere",
+      "weight": -0.8114339168908575
+    },
+    {
+      "index": 361,
+      "feature": "priza",
+      "weight": -0.17727890057409998
+    },
+    {
+      "index": 362,
+      "feature": "pro",
+      "weight": 1.1484909311248854
+    },
+    {
+      "index": 363,
+      "feature": "proasta",
+      "weight": -4.915797596454164
+    },
+    {
+      "index": 364,
+      "feature": "probabil",
+      "weight": 0.11608413557220852
+    },
+    {
+      "index": 365,
+      "feature": "problema",
+      "weight": 1.487910182997839
+    },
+    {
+      "index": 366,
+      "feature": "probleme",
+      "weight": 1.6821566582107137
+    },
+    {
+      "index": 367,
+      "feature": "produs",
+      "weight": 0.5395741564066568
+    },
+    {
+      "index": 368,
+      "feature": "produse",
+      "weight": -0.26615553552213683
+    },
+    {
+      "index": 369,
+      "feature": "produsul",
+      "weight": 0.13724430915557975
+    },
+    {
+      "index": 370,
+      "feature": "produsului",
+      "weight": -0.48696589477612306
+    },
+    {
+      "index": 371,
+      "feature": "prost",
+      "weight": -4.815578178412129
+    },
+    {
+      "index": 372,
+      "feature": "pt",
+      "weight": 0.47915005998928445
+    },
+    {
+      "index": 373,
+      "feature": "pus",
+      "weight": -0.3872892415608631
+    },
+    {
+      "index": 374,
+      "feature": "putea",
+      "weight": 0.4582465766431435
+    },
+    {
+      "index": 375,
+      "feature": "puternic",
+      "weight": 2.0986596404269293
+    },
+    {
+      "index": 376,
+      "feature": "putin",
+      "weight": -0.9398048135095765
+    },
+    {
+      "index": 377,
+      "feature": "putut",
+      "weight": -0.10433627057265082
+    },
+    {
+      "index": 378,
+      "feature": "radio",
+      "weight": 0.5184140270230956
+    },
+    {
+      "index": 379,
+      "feature": "ramane",
+      "weight": 0.22862252437168007
+    },
+    {
+      "index": 380,
+      "feature": "ramas",
+      "weight": -0.01135964588085964
+    },
+    {
+      "index": 381,
+      "feature": "rand",
+      "weight": -0.2830327662994763
+    },
+    {
+      "index": 382,
+      "feature": "rapid",
+      "weight": 2.428779211753088
+    },
+    {
+      "index": 383,
+      "feature": "rapida",
+      "weight": 1.8778862405154058
+    },
+    {
+      "index": 384,
+      "feature": "raport",
+      "weight": 1.5939937123431713
+    },
+    {
+      "index": 385,
+      "feature": "raportul",
+      "weight": 1.1504047286100523
+    },
+    {
+      "index": 386,
+      "feature": "rau",
+      "weight": -1.8629682436547346
+    },
+    {
+      "index": 387,
+      "feature": "recomand",
+      "weight": 2.396566139590147
+    },
+    {
+      "index": 388,
+      "feature": "repede",
+      "weight": 0.3745580910574233
+    },
+    {
+      "index": 389,
+      "feature": "rest",
+      "weight": 0.17106392208133428
+    },
+    {
+      "index": 390,
+      "feature": "retur",
+      "weight": -3.642713081444961
+    },
+    {
+      "index": 391,
+      "feature": "returnat",
+      "weight": -3.620921087441256
+    },
+    {
+      "index": 392,
+      "feature": "returnez",
+      "weight": -2.582986221418782
+    },
+    {
+      "index": 393,
+      "feature": "reusit",
+      "weight": 0.5183196788174538
+    },
+    {
+      "index": 394,
+      "feature": "review",
+      "weight": -0.1513184480424663
+    },
+    {
+      "index": 395,
+      "feature": "ron",
+      "weight": -0.03786876882646461
+    },
+    {
+      "index": 396,
+      "feature": "rupt",
+      "weight": -2.6815712207025486
+    },
+    {
+      "index": 397,
+      "feature": "s7",
+      "weight": 0.5831940580403492
+    },
+    {
+      "index": 398,
+      "feature": "sa",
+      "weight": -1.1955759264816166
+    },
+    {
+      "index": 399,
+      "feature": "samsung",
+      "weight": -0.11411717729710198
+    },
+    {
+      "index": 400,
+      "feature": "saptamana",
+      "weight": -0.05928008340170647
+    },
+    {
+      "index": 401,
+      "feature": "saptamani",
+      "weight": -0.7915622766583993
+    },
+    {
+      "index": 402,
+      "feature": "sau",
+      "weight": 0.16609645662841355
+    },
+    {
+      "index": 403,
+      "feature": "schimb",
+      "weight": -1.1178347805354518
+    },
+    {
+      "index": 404,
+      "feature": "schimbat",
+      "weight": -0.7592386522137775
+    },
+    {
+      "index": 405,
+      "feature": "scrie",
+      "weight": -0.8299664990963417
+    },
+    {
+      "index": 406,
+      "feature": "scurt",
+      "weight": -0.15101204124862558
+    },
+    {
+      "index": 407,
+      "feature": "se",
+      "weight": -1.7381311058100006
+    },
+    {
+      "index": 408,
+      "feature": "secunde",
+      "weight": -0.7660266395554582
+    },
+    {
+      "index": 409,
+      "feature": "service",
+      "weight": -1.5862066963454897
+    },
+    {
+      "index": 410,
+      "feature": "si",
+      "weight": 1.2740759198744445
+    },
+    {
+      "index": 411,
+      "feature": "sim",
+      "weight": -0.4248340794422281
+    },
+    {
+      "index": 412,
+      "feature": "simplu",
+      "weight": -0.04636320994513409
+    },
+    {
+      "index": 413,
+      "feature": "singur",
+      "weight": 0.034188366120521174
+    },
+    {
+      "index": 414,
+      "feature": "singura",
+      "weight": -0.08644620472368975
+    },
+    {
+      "index": 415,
+      "feature": "singurul",
+      "weight": 1.1844799351687978
+    },
+    {
+      "index": 416,
+      "feature": "sistemul",
+      "weight": -0.36180416876503807
+    },
+    {
+      "index": 417,
+      "feature": "site",
+      "weight": 0.29697205092636253
+    },
+    {
+      "index": 418,
+      "feature": "slab",
+      "weight": -5.694066569786721
+    },
+    {
+      "index": 419,
+      "feature": "slaba",
+      "weight": -5.4517762491824415
+    },
+    {
+      "index": 420,
+      "feature": "smartwatch",
+      "weight": 0.3696134925941611
+    },
+    {
+      "index": 421,
+      "feature": "sony",
+      "weight": 0.9595957801647941
+    },
+    {
+      "index": 422,
+      "feature": "spate",
+      "weight": 0.4888060014779516
+    },
+    {
+      "index": 423,
+      "feature": "sper",
+      "weight": 1.502192337083092
+    },
+    {
+      "index": 424,
+      "feature": "spre",
+      "weight": -0.27185851457515237
+    },
+    {
+      "index": 425,
+      "feature": "spun",
+      "weight": 0.7529293867309657
+    },
+    {
+      "index": 426,
+      "feature": "spune",
+      "weight": 0.6357115983360232
+    },
+    {
+      "index": 427,
+      "feature": "sta",
+      "weight": -0.15092188720657482
+    },
+    {
+      "index": 428,
+      "feature": "stau",
+      "weight": -0.3941619037281969
+    },
+    {
+      "index": 429,
+      "feature": "stea",
+      "weight": -1.8138909209443166
+    },
+    {
+      "index": 430,
+      "feature": "stele",
+      "weight": 1.031463995500935
+    },
+    {
+      "index": 431,
+      "feature": "stiu",
+      "weight": 0.5158692704839445
+    },
+    {
+      "index": 432,
+      "feature": "stricat",
+      "weight": -2.5187717039925923
+    },
+    {
+      "index": 433,
+      "feature": "sub",
+      "weight": -1.5393899055137443
+    },
+    {
+      "index": 434,
+      "feature": "suficient",
+      "weight": 1.80223096981864
+    },
+    {
+      "index": 435,
+      "feature": "suna",
+      "weight": 0.7708146869949736
+    },
+    {
+      "index": 436,
+      "feature": "sunet",
+      "weight": 0.5500072451484895
+    },
+    {
+      "index": 437,
+      "feature": "sunetul",
+      "weight": 0.331160579361
+    },
+    {
+      "index": 438,
+      "feature": "sunetului",
+      "weight": 0.7981223055520168
+    },
+    {
+      "index": 439,
+      "feature": "sunt",
+      "weight": 0.7309075019870421
+    },
+    {
+      "index": 440,
+      "feature": "super",
+      "weight": 4.738046087530321
+    },
+    {
+      "index": 441,
+      "feature": "suport",
+      "weight": 0.46832094956129355
+    },
+    {
+      "index": 442,
+      "feature": "suportul",
+      "weight": -0.8809018748752475
+    },
+    {
+      "index": 443,
+      "feature": "tableta",
+      "weight": 0.8393419622938598
+    },
+    {
+      "index": 444,
+      "feature": "tare",
+      "weight": 1.1987946270011522
+    },
+    {
+      "index": 445,
+      "feature": "te",
+      "weight": 0.05350620300864881
+    },
+    {
+      "index": 446,
+      "feature": "telefoane",
+      "weight": 0.3030439943904981
+    },
+    {
+      "index": 447,
+      "feature": "telefon",
+      "weight": -0.29380551030481833
+    },
+    {
+      "index": 448,
+      "feature": "telefonul",
+      "weight": -0.3997959775238405
+    },
+    {
+      "index": 449,
+      "feature": "telefonului",
+      "weight": -0.4266076774483099
+    },
+    {
+      "index": 450,
+      "feature": "testat",
+      "weight": 1.0729624820912536
+    },
+    {
+      "index": 451,
+      "feature": "ti",
+      "weight": -0.1395760608963676
+    },
+    {
+      "index": 452,
+      "feature": "timp",
+      "weight": 1.0172126874394385
+    },
+    {
+      "index": 453,
+      "feature": "timpul",
+      "weight": -0.10189203305704088
+    },
+    {
+      "index": 454,
+      "feature": "tin",
+      "weight": -0.5594976856749235
+    },
+    {
+      "index": 455,
+      "feature": "tine",
+      "weight": 0.6006716063959927
+    },
+    {
+      "index": 456,
+      "feature": "tinut",
+      "weight": -1.676950572248552
+    },
+    {
+      "index": 457,
+      "feature": "toata",
+      "weight": 0.03863799721459567
+    },
+    {
+      "index": 458,
+      "feature": "toate",
+      "weight": 0.0045358396785889375
+    },
+    {
+      "index": 459,
+      "feature": "tot",
+      "weight": -0.511936099442202
+    },
+    {
+      "index": 460,
+      "feature": "total",
+      "weight": -1.1366902180436438
+    },
+    {
+      "index": 461,
+      "feature": "toti",
+      "weight": 2.3031304070456224
+    },
+    {
+      "index": 462,
+      "feature": "totul",
+      "weight": 0.6431991177885146
+    },
+    {
+      "index": 463,
+      "feature": "totusi",
+      "weight": 1.3212621815044896
+    },
+    {
+      "index": 464,
+      "feature": "treaba",
+      "weight": 1.8998344992716023
+    },
+    {
+      "index": 465,
+      "feature": "trebui",
+      "weight": -1.8022927404993154
+    },
+    {
+      "index": 466,
+      "feature": "trebuie",
+      "weight": 0.503685289846644
+    },
+    {
+      "index": 467,
+      "feature": "trimis",
+      "weight": -1.2089052962967552
+    },
+    {
+      "index": 468,
+      "feature": "ul",
+      "weight": -0.29967605093429983
+    },
+    {
+      "index": 469,
+      "feature": "un",
+      "weight": 1.0013703179249112
+    },
+    {
+      "index": 470,
+      "feature": "una",
+      "weight": -0.36346670550127097
+    },
+    {
+      "index": 471,
+      "feature": "unde",
+      "weight": 0.690507241210138
+    },
+    {
+      "index": 472,
+      "feature": "undeva",
+      "weight": -0.33972785851638626
+    },
+    {
+      "index": 473,
+      "feature": "unui",
+      "weight": 0.3318590546447097
+    },
+    {
+      "index": 474,
+      "feature": "unul",
+      "weight": -0.36128777867464307
+    },
+    {
+      "index": 475,
+      "feature": "ureche",
+      "weight": -0.5543038855116165
+    },
+    {
+      "index": 476,
+      "feature": "uri",
+      "weight": 0.3887336103824156
+    },
+    {
+      "index": 477,
+      "feature": "urma",
+      "weight": -0.2933450212072073
+    },
+    {
+      "index": 478,
+      "feature": "usb",
+      "weight": 0.6190159321485674
+    },
+    {
+      "index": 479,
+      "feature": "usor",
+      "weight": 2.1886088099481187
+    },
+    {
+      "index": 480,
+      "feature": "util",
+      "weight": 2.695273150277584
+    },
+    {
+      "index": 481,
+      "feature": "utilizare",
+      "weight": -0.4290010605602493
+    },
+    {
+      "index": 482,
+      "feature": "va",
+      "weight": 0.002482715466034088
+    },
+    {
+      "index": 483,
+      "feature": "vad",
+      "weight": -0.13294337797087202
+    },
+    {
+      "index": 484,
+      "feature": "vazut",
+      "weight": 0.37756779354966263
+    },
+    {
+      "index": 485,
+      "feature": "vede",
+      "weight": -0.33995385993437943
+    },
+    {
+      "index": 486,
+      "feature": "vedere",
+      "weight": 0.7397550484593916
+    },
+    {
+      "index": 487,
+      "feature": "venit",
+      "weight": -0.6895784178183222
+    },
+    {
+      "index": 488,
+      "feature": "ventuza",
+      "weight": -0.8613870296164323
+    },
+    {
+      "index": 489,
+      "feature": "vine",
+      "weight": 0.5412970445297205
+    },
+    {
+      "index": 490,
+      "feature": "viteza",
+      "weight": 0.25877291964795407
+    },
+    {
+      "index": 491,
+      "feature": "voi",
+      "weight": -1.6847047132289747
+    },
+    {
+      "index": 492,
+      "feature": "volum",
+      "weight": 1.0217719408237709
+    },
+    {
+      "index": 493,
+      "feature": "volumul",
+      "weight": 0.3054510687943362
+    },
+    {
+      "index": 494,
+      "feature": "vrei",
+      "weight": 0.9663799517243761
+    },
+    {
+      "index": 495,
+      "feature": "vreo",
+      "weight": 0.5940288159244185
+    },
+    {
+      "index": 496,
+      "feature": "zi",
+      "weight": -1.0042146445688684
+    },
+    {
+      "index": 497,
+      "feature": "zic",
+      "weight": 0.053286631487069594
+    },
+    {
+      "index": 498,
+      "feature": "zile",
+      "weight": -0.731026637820972
+    },
+    {
+      "index": 499,
+      "feature": "zis",
+      "weight": -0.9254486603925202
+    }
+  ],
+  "intercept": -0.17150055512306672,
+  "class_mapping": {
+    "0": "negativ",
+    "1": "pozitiv"
+  },
+  "decision_rule": "z = sum_i w_i * x_i + intercept; prezice 1 (pozitiv) daca z > 0",
+  "vectorizer_config": {
+    "analyzer": "word",
+    "binary": false,
+    "decode_error": "strict",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "max_df": 1.0,
+    "max_features": 500,
+    "min_df": 1,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": false,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null,
+    "n_features_actual": 500,
+    "fitted_on": "train (fara validation si test)"
+  },
+  "model_config": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  }
+}

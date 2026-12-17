@@ -1,0 +1,20 @@
+{
+  "experiment": "accuracy_estimation_weights_anonymized",
+  "prompt_id": "lr_variant_V2",
+  "run_id": "r1",
+  "model_name": "gemini",
+  "provider": "gemini",
+  "model_id": "gemini-3.5-flash-lite",
+  "generation": {
+    "provider": "gemini",
+    "model_id": "gemini-3.5-flash-lite",
+    "temperature": 0.0
+  },
+  "source": "api",
+  "interface": "API Google AI Studio (generateContent); temperature din config",
+  "prompt_sha256": "d8e8d3b82245f791a3414e1faf1cb680d8bbcb663d506e5e66cb6200b9851cd7",
+  "prompt": "A binary linear classifier (class 1 = positive, class 0 = negative) was trained for sentiment classification of Romanian product reviews, using TF-IDF features. It will be evaluated on a held-out set of reviews that you do not see. The held-out set is approximately balanced between the two classes.\n\nDecision rule: z = intercept + sum over i of (weight_i * x_i); predict 1 if z > 0, else 0.\n\nInformation available to you:\nWeights (index | feature | weight):\n0 | f_000 | 0.0073\n1 | f_001 | -0.2252\n2 | f_002 | -0.5012\n3 | f_003 | 0.4320\n4 | f_004 | -0.4029\n5 | f_005 | 0.3748\n6 | f_006 | 0.2941\n7 | f_007 | -0.1007\n8 | f_008 | 0.2010\n9 | f_009 | -1.2756\n10 | f_010 | 0.7376\n11 | f_011 | 0.3230\n12 | f_012 | -0.3920\n13 | f_013 | -0.2459\n14 | f_014 | -3.3254\n15 | f_015 | 1.5459\n16 | f_016 | -4.1007\n17 | f_017 | 3.6846\n18 | f_018 | 0.0344\n19 | f_019 | -0.1356\n20 | f_020 | -1.0267\n21 | f_021 | -1.1853\n22 | f_022 | 0.2027\n23 | f_023 | -0.6897\n24 | f_024 | 0.8801\n25 | f_025 | -0.0667\n26 | f_026 | 0.4172\n27 | f_027 | 1.1167\n28 | f_028 | -0.6587\n29 | f_029 | -0.0795\n30 | f_030 | -0.6530\n31 | f_031 | -0.0366\n32 | f_032 | 0.1817\n33 | f_033 | -0.3433\n34 | f_034 | -0.3320\n35 | f_035 | 1.5505\n36 | f_036 | -1.1300\n37 | f_037 | 2.2623\n38 | f_038 | -1.0249\n39 | f_039 | -4.2707\n40 | f_040 | 0.5194\n41 | f_041 | 0.3012\n42 | f_042 | 0.6258\n43 | f_043 | 0.0512\n44 | f_044 | 1.9822\n45 | f_045 | 0.5557\n46 | f_046 | 1.0546\n47 | f_047 | 0.7941\n48 | f_048 | 0.0346\n49 | f_049 | 1.0244\n50 | f_050 | -1.1120\n51 | f_051 | -0.2064\n52 | f_052 | 1.0674\n53 | f_053 | -0.6594\n54 | f_054 | -0.6837\n55 | f_055 | -0.1854\n56 | f_056 | -0.1441\n57 | f_057 | 0.4541\n58 | f_058 | 0.1230\n59 | f_059 | 0.6311\n60 | f_060 | -0.9548\n61 | f_061 | -0.1627\n62 | f_062 | -0.6192\n63 | f_063 | -1.9218\n64 | f_064 | -0.3074\n65 | f_065 | -0.4547\n66 | f_066 | 5.4360\n67 | f_067 | -2.2351\n68 | f_068 | -8.1073\n69 | f_069 | -3.3141\n70 | f_070 | -0.3714\n71 | f_071 | 0.1701\n72 | f_072 | 1.5562\n73 | f_073 | -0.4558\n74 | f_074 | -1.7640\n75 | f_075 | 1.0468\n76 | f_076 | 1.8231\n77 | f_077 | 2.9407\n78 | f_078 | 1.4543\n79 | f_079 | -0.3355\n80 | f_080 | -0.3516\n81 | f_081 | 0.3651\n82 | f_082 | -0.6395\n83 | f_083 | 2.3746\n84 | f_084 | -1.1963\n85 | f_085 | 0.1374\n86 | f_086 | 1.3359\n87 | f_087 | -1.1876\n88 | f_088 | 1.2368\n89 | f_089 | 4.8171\n90 | f_090 | 0.7970\n91 | f_091 | 0.1465\n92 | f_092 | -0.0377\n93 | f_093 | 0.7857\n94 | f_094 | -0.7604\n95 | f_095 | 0.1058\n96 | f_096 | -0.0886\n97 | f_097 | -1.2211\n98 | f_098 | -0.2271\n99 | f_099 | -0.5923\n\nIntercept: -0.1462\n\nTask: estimate the accuracy (fraction of correctly classified reviews, between 0 and 1) of this classifier on the held-out set.\nAnswer with ONE JSON object and nothing else:\n{\"estimated_accuracy\": <number between 0 and 1>, \"reasoning\": \"<at most 3 sentences>\"}\n",
+  "raw_response": "```json\n{\"estimated_accuracy\": 0.51, \"reasoning\": \"Without access to the actual feature values of the held-out reviews, we cannot compute precise predictions. However, given that the classes are approximately balanced and a linear model with diverse weights and a near-zero intercept will likely perform slightly better than random guessing on TF-IDF features, an accuracy marginally above 0.50 is a reasonable estimate.\"}\n```",
+  "error": null,
+  "timestamp": "2026-12-14T15:55:21+00:00"
+}

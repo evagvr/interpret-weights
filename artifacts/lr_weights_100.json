@@ -1,0 +1,553 @@
+{
+  "weights": [
+    {
+      "index": 0,
+      "feature": "10",
+      "weight": 0.007301215257020743
+    },
+    {
+      "index": 1,
+      "feature": "aceasta",
+      "weight": -0.22521155268993548
+    },
+    {
+      "index": 2,
+      "feature": "acest",
+      "weight": -0.5012449557621431
+    },
+    {
+      "index": 3,
+      "feature": "acum",
+      "weight": 0.4319771660092219
+    },
+    {
+      "index": 4,
+      "feature": "am",
+      "weight": -0.4028640834127588
+    },
+    {
+      "index": 5,
+      "feature": "ar",
+      "weight": -0.37475445528030327
+    },
+    {
+      "index": 6,
+      "feature": "are",
+      "weight": 0.29414572228383035
+    },
+    {
+      "index": 7,
+      "feature": "asa",
+      "weight": 0.10069110655595621
+    },
+    {
+      "index": 8,
+      "feature": "asta",
+      "weight": -0.20095524412081703
+    },
+    {
+      "index": 9,
+      "feature": "au",
+      "weight": -1.2756201384212047
+    },
+    {
+      "index": 10,
+      "feature": "aude",
+      "weight": 0.7375576869320587
+    },
+    {
+      "index": 11,
+      "feature": "banii",
+      "weight": 0.3230210818763014
+    },
+    {
+      "index": 12,
+      "feature": "bateria",
+      "weight": -0.39201385782016596
+    },
+    {
+      "index": 13,
+      "feature": "baterie",
+      "weight": -0.24589963690161087
+    },
+    {
+      "index": 14,
+      "feature": "bine",
+      "weight": 3.3253612968582322
+    },
+    {
+      "index": 15,
+      "feature": "boxa",
+      "weight": 1.5458799247154449
+    },
+    {
+      "index": 16,
+      "feature": "bun",
+      "weight": 4.100715919939674
+    },
+    {
+      "index": 17,
+      "feature": "buna",
+      "weight": 3.684649870288756
+    },
+    {
+      "index": 18,
+      "feature": "ca",
+      "weight": -0.034448804162424476
+    },
+    {
+      "index": 19,
+      "feature": "calitate",
+      "weight": -0.13559619561978292
+    },
+    {
+      "index": 20,
+      "feature": "cam",
+      "weight": 1.0266739497791146
+    },
+    {
+      "index": 21,
+      "feature": "cand",
+      "weight": -1.1853244174077928
+    },
+    {
+      "index": 22,
+      "feature": "care",
+      "weight": 0.20268856629932322
+    },
+    {
+      "index": 23,
+      "feature": "cat",
+      "weight": 0.6897220787265455
+    },
+    {
+      "index": 24,
+      "feature": "ce",
+      "weight": 0.8801242900128556
+    },
+    {
+      "index": 25,
+      "feature": "ceas",
+      "weight": 0.0666997642239166
+    },
+    {
+      "index": 26,
+      "feature": "cel",
+      "weight": 0.4171520804190582
+    },
+    {
+      "index": 27,
+      "feature": "chiar",
+      "weight": 1.1167375237206685
+    },
+    {
+      "index": 28,
+      "feature": "cu",
+      "weight": 0.65870893558103
+    },
+    {
+      "index": 29,
+      "feature": "cum",
+      "weight": 0.07945441222135641
+    },
+    {
+      "index": 30,
+      "feature": "cumparat",
+      "weight": -0.6529972601084034
+    },
+    {
+      "index": 31,
+      "feature": "daca",
+      "weight": -0.03662479934007468
+    },
+    {
+      "index": 32,
+      "feature": "dar",
+      "weight": 0.18171892686947844
+    },
+    {
+      "index": 33,
+      "feature": "de",
+      "weight": 0.3432523257595456
+    },
+    {
+      "index": 34,
+      "feature": "decat",
+      "weight": -0.33203505697370056
+    },
+    {
+      "index": 35,
+      "feature": "destul",
+      "weight": 1.5504771409299691
+    },
+    {
+      "index": 36,
+      "feature": "din",
+      "weight": -1.130024426203069
+    },
+    {
+      "index": 37,
+      "feature": "doar",
+      "weight": -2.2623179256173493
+    },
+    {
+      "index": 38,
+      "feature": "doua",
+      "weight": -1.024920797957649
+    },
+    {
+      "index": 39,
+      "feature": "dupa",
+      "weight": -4.270731431761068
+    },
+    {
+      "index": 40,
+      "feature": "el",
+      "weight": 0.5194047694879396
+    },
+    {
+      "index": 41,
+      "feature": "emag",
+      "weight": 0.30115305530067465
+    },
+    {
+      "index": 42,
+      "feature": "este",
+      "weight": 0.6257922776928682
+    },
+    {
+      "index": 43,
+      "feature": "eu",
+      "weight": 0.05123946281136121
+    },
+    {
+      "index": 44,
+      "feature": "face",
+      "weight": 1.982191464576195
+    },
+    {
+      "index": 45,
+      "feature": "fara",
+      "weight": 0.5556528056546277
+    },
+    {
+      "index": 46,
+      "feature": "fi",
+      "weight": 1.0546250469619227
+    },
+    {
+      "index": 47,
+      "feature": "foarte",
+      "weight": 0.7941089122122708
+    },
+    {
+      "index": 48,
+      "feature": "fost",
+      "weight": 0.034631399897471944
+    },
+    {
+      "index": 49,
+      "feature": "functioneaza",
+      "weight": 1.0244062126958202
+    },
+    {
+      "index": 50,
+      "feature": "iar",
+      "weight": -1.112044422690073
+    },
+    {
+      "index": 51,
+      "feature": "il",
+      "weight": 0.2064088657943706
+    },
+    {
+      "index": 52,
+      "feature": "imi",
+      "weight": 1.067418250074386
+    },
+    {
+      "index": 53,
+      "feature": "in",
+      "weight": -0.6594267679458486
+    },
+    {
+      "index": 54,
+      "feature": "incarca",
+      "weight": 0.6836778698330768
+    },
+    {
+      "index": 55,
+      "feature": "incarcat",
+      "weight": -0.18542002922780526
+    },
+    {
+      "index": 56,
+      "feature": "la",
+      "weight": -0.14405506945189953
+    },
+    {
+      "index": 57,
+      "feature": "le",
+      "weight": 0.4540739290122135
+    },
+    {
+      "index": 58,
+      "feature": "lei",
+      "weight": 0.12303031218059561
+    },
+    {
+      "index": 59,
+      "feature": "ma",
+      "weight": 0.6310677490424993
+    },
+    {
+      "index": 60,
+      "feature": "mai",
+      "weight": -0.954814200815826
+    },
+    {
+      "index": 61,
+      "feature": "mare",
+      "weight": -0.1627318407347908
+    },
+    {
+      "index": 62,
+      "feature": "merge",
+      "weight": 0.6191935404073635
+    },
+    {
+      "index": 63,
+      "feature": "merita",
+      "weight": 1.921809501410345
+    },
+    {
+      "index": 64,
+      "feature": "mi",
+      "weight": -0.30735802688627634
+    },
+    {
+      "index": 65,
+      "feature": "mult",
+      "weight": 0.4546658001618368
+    },
+    {
+      "index": 66,
+      "feature": "multumit",
+      "weight": 5.435985155808369
+    },
+    {
+      "index": 67,
+      "feature": "nici",
+      "weight": -2.235130179123422
+    },
+    {
+      "index": 68,
+      "feature": "nu",
+      "weight": -8.107272738316768
+    },
+    {
+      "index": 69,
+      "feature": "ok",
+      "weight": 3.31413279451352
+    },
+    {
+      "index": 70,
+      "feature": "ore",
+      "weight": -0.37135120035300473
+    },
+    {
+      "index": 71,
+      "feature": "ori",
+      "weight": 0.17012434545831187
+    },
+    {
+      "index": 72,
+      "feature": "pana",
+      "weight": 1.556206056677646
+    },
+    {
+      "index": 73,
+      "feature": "pe",
+      "weight": -0.45576276716602626
+    },
+    {
+      "index": 74,
+      "feature": "pentru",
+      "weight": 1.7639753610545117
+    },
+    {
+      "index": 75,
+      "feature": "poate",
+      "weight": 1.0468276506427343
+    },
+    {
+      "index": 76,
+      "feature": "pot",
+      "weight": 1.8230597101600883
+    },
+    {
+      "index": 77,
+      "feature": "pret",
+      "weight": 2.940723525010713
+    },
+    {
+      "index": 78,
+      "feature": "pretul",
+      "weight": 1.454273208068244
+    },
+    {
+      "index": 79,
+      "feature": "produs",
+      "weight": 0.335488310840905
+    },
+    {
+      "index": 80,
+      "feature": "produsul",
+      "weight": -0.3516431191625566
+    },
+    {
+      "index": 81,
+      "feature": "pt",
+      "weight": 0.36505587260370465
+    },
+    {
+      "index": 82,
+      "feature": "putin",
+      "weight": -0.639501190413677
+    },
+    {
+      "index": 83,
+      "feature": "recomand",
+      "weight": 2.3746461969711627
+    },
+    {
+      "index": 84,
+      "feature": "sa",
+      "weight": -1.1962776918089038
+    },
+    {
+      "index": 85,
+      "feature": "sau",
+      "weight": 0.13742774199656538
+    },
+    {
+      "index": 86,
+      "feature": "se",
+      "weight": -1.3358579045038887
+    },
+    {
+      "index": 87,
+      "feature": "si",
+      "weight": 1.1876176621744874
+    },
+    {
+      "index": 88,
+      "feature": "sunt",
+      "weight": 1.236839775913713
+    },
+    {
+      "index": 89,
+      "feature": "super",
+      "weight": 4.817073617205361
+    },
+    {
+      "index": 90,
+      "feature": "tableta",
+      "weight": 0.7969941199787312
+    },
+    {
+      "index": 91,
+      "feature": "telefon",
+      "weight": -0.14649330457776574
+    },
+    {
+      "index": 92,
+      "feature": "telefonul",
+      "weight": -0.03771380732868869
+    },
+    {
+      "index": 93,
+      "feature": "tine",
+      "weight": 0.7856819872755864
+    },
+    {
+      "index": 94,
+      "feature": "tot",
+      "weight": -0.7604118786157902
+    },
+    {
+      "index": 95,
+      "feature": "trebuie",
+      "weight": 0.10580082569546376
+    },
+    {
+      "index": 96,
+      "feature": "ul",
+      "weight": -0.08855191969104352
+    },
+    {
+      "index": 97,
+      "feature": "un",
+      "weight": 1.2211379977791599
+    },
+    {
+      "index": 98,
+      "feature": "va",
+      "weight": -0.22711195013746538
+    },
+    {
+      "index": 99,
+      "feature": "zile",
+      "weight": -0.5922723560023351
+    }
+  ],
+  "intercept": -0.14620436626155864,
+  "class_mapping": {
+    "0": "negativ",
+    "1": "pozitiv"
+  },
+  "decision_rule": "z = sum_i w_i * x_i + intercept; prezice 1 (pozitiv) daca z > 0",
+  "vectorizer_config": {
+    "analyzer": "word",
+    "binary": false,
+    "decode_error": "strict",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "max_df": 1.0,
+    "max_features": 100,
+    "min_df": 1,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": false,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null,
+    "n_features_actual": 100,
+    "fitted_on": "train (fara validation si test)"
+  },
+  "model_config": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  }
+}

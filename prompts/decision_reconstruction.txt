@@ -1,0 +1,17 @@
+You are given a trained binary linear classifier (logistic regression) for Romanian product-review sentiment, and one document represented as a TF-IDF vector.
+
+Decision rule of the classifier:
+  z = intercept + sum over features i of (weight_i * x_i)
+  predicted class = 1 (positive) if z > 0, otherwise 0 (negative)
+
+Classifier weights (index | feature | weight):
+$weights_table
+
+Intercept: $intercept
+
+Non-zero TF-IDF values of the document (index | feature | value). All other values are 0:
+$vector_table
+
+Task: reconstruct what THIS classifier computes for this document. Do not judge the sentiment yourself; follow the classifier.
+Answer with ONE JSON object and nothing else, with exactly these keys:
+{"logit": <number, your computed z>, "prediction": <0 or 1>, "top_positive": [<up to 3 feature indices with the largest positive contribution weight_i*x_i>], "top_negative": [<up to 3 feature indices with the most negative contribution>]}

@@ -1,0 +1,61 @@
+{
+  "_comment": "Configuratia comuna a proiectului.",
+  "seed": 42,
+  "data": {
+    "source": "github",
+    "github_base_url": "https://raw.githubusercontent.com/ancatache/LaRoSeDa/main/data_splitted/",
+    "files": {
+      "train": {"name": "laroseda_train.json", "sha256": "808ae4c9c17d6d75801c48e838d8a700fd950ec9654ab60c386e38193b8f1b8e"},
+      "test": {"name": "laroseda_test.json", "sha256": "6084cabe923da9f71413357eaa84f3ea4523ef5ff0e81e2c3ac3861405e2151a"}
+    },
+    "hf_dataset_id": "universityofbucharest/laroseda",
+    "cache_dir": "data/raw",
+    "text_field": "content",
+    "validation_size": 0.15
+  },
+  "tfidf": {
+    "max_features": 100,
+    "ngram_range": [1, 1],
+    "lowercase": true,
+    "strip_accents": null,
+    "stop_words": null,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "sublinear_tf": false,
+    "norm": "l2"
+  },
+  "classifiers": {
+    "logistic_regression": {"C": 1.0, "max_iter": 1000},
+    "linear_svm": {"C": 1.0, "max_iter": 5000},
+    "multinomial_nb": {"alpha": 1.0},
+    "sgd": {"loss": "hinge", "alpha": 0.0001, "max_iter": 1000},
+    "dummy": {"strategy": "most_frequent"}
+  },
+  "pilot": {
+    "_comment": "10 documente (subset al esantionului fix de 20).",
+    "n_documents": 10,
+    "split": "validation",
+    "_comment_models": "Modelele incluse in tabelul comun al pilotului.",
+    "models": ["gpt-oss-120b", "gemini", "chatgpt-web", "claude-web"]
+  },
+  "llm": {
+    "_comment": "mode: offline (fara retea, doar raspunsuri salvate), manual (exporta prompturi si citeste raspunsurile lipite manual), api (apeluri reale; cere cheie + ALLOW_API_CALLS=1). Vezi docs/llm_access.md.",
+    "mode": "offline",
+    "temperature": 0.0,
+    "max_retries": 3,
+    "min_seconds_between_calls": 4,
+    "models": [
+      {"name": "gemini", "provider": "gemini", "model_id": "gemini-3.5-flash-lite", "enabled": false,
+       "interface": "API Google AI Studio (generateContent); temperature din config",
+       "note": "Free tier listat pe google ai studio"},
+      {"name": "gpt-oss-120b", "provider": "groq", "model_id": "openai/gpt-oss-120b", "enabled": false,
+       "interface": "API Groq (chat completions); temperature din config",
+       "note": "Model 'production' pe console.groq.com/docs/models, re-verificat la 2026-12-09."},
+      {"name": "claude-web", "provider": "manual", "model_id": "Claude Opus 5.5", "enabled": false,
+       "interface": "claude.ai (web), conversatie noua/temporara; temperatura nu se poate seta",
+       "note": "Raspunsuri copiate manual din claude.ai. Nu face apeluri API."},
+      {"name": "chatgpt-web", "provider": "manual", "model_id": "GPT-6", "enabled": false,
+       "interface": "chatgpt.com (web), conversatie noua/temporara; temperatura nu se poate seta",
+       "note": "Raspunsuri copiate manual din chatgpt.com. Nu face apeluri API."}
+    ]
+  }
+}

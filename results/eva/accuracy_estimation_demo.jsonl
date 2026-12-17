@@ -1,0 +1,1 @@
+{"experiment": "accuracy_estimation", "member": "eva", "source": "illustrative", "condition": "weights_vocab_train_stats", "model_id": null, "split": "validation", "seed": 42, "estimated_accuracy": 0.78, "real_accuracy": 0.8172222222222222, "abs_error": 0.03722222222222216, "timestamp": "2026-12-08T18:09:19+00:00", "git_commit": null}

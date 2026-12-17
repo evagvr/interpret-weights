@@ -1,0 +1,15 @@
+Below are the weights of a binary linear classifier for sentiment analysis of Romanian product reviews (from an e-commerce website). Class 1 = positive review, class 0 = negative review.
+
+Each review is represented as a TF-IDF vector over the $n_features words below (unigrams, lowercase, Romanian without diacritics). TF-IDF values are non-negative. Every non-zero document vector has Euclidean norm 1; a review that contains none of these words is represented by the all-zero vector (norm 0).
+
+Decision rule: z = intercept + sum over i of (weight_i * x_i); predict 1 if z > 0, else 0.
+The intercept is fixed at $intercept and will not be changed.
+
+Some of the weights below have been damaged. You are not told which ones or how many.
+
+Current weights (index | feature | weight):
+$weights_table
+
+Task: return a repaired version of ALL $n_features weights. Change the weights you believe are damaged; keep the others as they are.
+Answer with ONE JSON object and nothing else, in exactly this format, with every index from 0 to $last_index appearing exactly once:
+{"weights": [{"index": 0, "feature": "<feature at index 0>", "weight": <number>}, ...]}
