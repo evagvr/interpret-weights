@@ -1,0 +1,5 @@
+model_name,model_id,n_documents,n_valid,n_invalid,n_api_error,n_missing,coverage,agreement_valid,agreement_all,accuracy_vs_label_valid,logit_mae_valid,n_inconsistent_logit_prediction,mean_sign_accuracy,mean_top3_overlap_pos,mean_top3_overlap_neg,classifier_accuracy_on_same_docs
+gpt-oss-120b,openai/gpt-oss-120b,10,10,0,0,0,1.0,1.0,1.0,0.7,0.0002689688308470384,0,1.0,1.0,1.0,0.7
+gemini,gemini-3.5-flash-lite,10,10,0,0,0,1.0,1.0,1.0,0.7,0.8860799558591361,0,0.9833333333333334,0.8518518518518519,1.0,0.7
+chatgpt-web,GPT-6,10,10,0,0,0,1.0,1.0,1.0,0.7,0.00016057883084704127,0,1.0,1.0,1.0,0.7
+claude-web,Claude Opus 5.5,10,10,0,0,0,1.0,1.0,1.0,0.7,0.0001626524609125768,0,1.0,1.0,1.0,0.7
