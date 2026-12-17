@@ -1,0 +1,7 @@
+,0
+n_damaged,10.0
+damaged_sign_restored,1.0
+intact_weights_changed,73.0
+intact_sign_broken,0.0
+mean_abs_diff_to_original_before,0.25268001813547797
+mean_abs_diff_to_original_after,0.09055852141111638

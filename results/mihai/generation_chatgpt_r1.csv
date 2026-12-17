@@ -1,0 +1,2 @@
+model,status,eroare,n,accuracy,macro_f1,confusion_matrix
+chatgpt-web,valid,,1800,0.7438888888888889,0.7404564251109815,"[[566, 334], [127, 773]]"

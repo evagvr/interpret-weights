@@ -1,0 +1,2 @@
+model,status,eroare,n,accuracy,macro_f1,confusion_matrix
+gpt-oss-120b,valid,,1800,0.6872222222222222,0.6870436245869942,"[[597, 303], [260, 640]]"

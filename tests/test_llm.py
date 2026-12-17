@@ -32,6 +32,7 @@ def test_offline_mode_makes_no_call_and_exports_prompt(tmp_results, no_network):
 
 
 def test_api_mode_without_permission_is_refused(tmp_results, no_network, monkeypatch):
+    monkeypatch.setattr(llm, "ROOT", tmp_results)
     monkeypatch.delenv("ALLOW_API_CALLS", raising=False)
     cfg = {"llm": {**CFG_OFFLINE["llm"], "mode": "api"}}
     with pytest.raises(PermissionError):

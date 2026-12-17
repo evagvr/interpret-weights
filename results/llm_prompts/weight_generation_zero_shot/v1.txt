@@ -1,0 +1,111 @@
+You will design the weights of a binary linear classifier for sentiment analysis of Romanian product reviews (from an e-commerce website). Class 1 = positive review, class 0 = negative review.
+
+Each review is represented as a TF-IDF vector over the 100 words below (unigrams, lowercase, Romanian without diacritics). TF-IDF values are non-negative. Every non-zero document vector has Euclidean norm 1; a review that contains none of these words is represented by the all-zero vector (norm 0).
+
+Decision rule: z = intercept + sum over i of (weight_i * x_i); predict 1 if z > 0, else 0.
+
+Vocabulary (index | feature):
+0 | 10
+1 | aceasta
+2 | acest
+3 | acum
+4 | am
+5 | ar
+6 | are
+7 | asa
+8 | asta
+9 | au
+10 | aude
+11 | banii
+12 | bateria
+13 | baterie
+14 | bine
+15 | boxa
+16 | bun
+17 | buna
+18 | ca
+19 | calitate
+20 | cam
+21 | cand
+22 | care
+23 | cat
+24 | ce
+25 | ceas
+26 | cel
+27 | chiar
+28 | cu
+29 | cum
+30 | cumparat
+31 | daca
+32 | dar
+33 | de
+34 | decat
+35 | destul
+36 | din
+37 | doar
+38 | doua
+39 | dupa
+40 | el
+41 | emag
+42 | este
+43 | eu
+44 | face
+45 | fara
+46 | fi
+47 | foarte
+48 | fost
+49 | functioneaza
+50 | iar
+51 | il
+52 | imi
+53 | in
+54 | incarca
+55 | incarcat
+56 | la
+57 | le
+58 | lei
+59 | ma
+60 | mai
+61 | mare
+62 | merge
+63 | merita
+64 | mi
+65 | mult
+66 | multumit
+67 | nici
+68 | nu
+69 | ok
+70 | ore
+71 | ori
+72 | pana
+73 | pe
+74 | pentru
+75 | poate
+76 | pot
+77 | pret
+78 | pretul
+79 | produs
+80 | produsul
+81 | pt
+82 | putin
+83 | recomand
+84 | sa
+85 | sau
+86 | se
+87 | si
+88 | sunt
+89 | super
+90 | tableta
+91 | telefon
+92 | telefonul
+93 | tine
+94 | tot
+95 | trebuie
+96 | ul
+97 | un
+98 | va
+99 | zile
+
+Task: choose a weight for EVERY index (positive weights push towards the positive class, negative weights towards the negative class) and an intercept.
+Answer with ONE JSON object and nothing else, in exactly this format, with every index from 0 to 99 appearing exactly once:
+{"weights": [{"index": 0, "feature": "<feature at index 0>", "weight": <number>}, ...], "intercept": <number>}
